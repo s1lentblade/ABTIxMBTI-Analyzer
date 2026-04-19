@@ -1,0 +1,1165 @@
+{
+  "subject": {
+    "name": "Jordan Park",
+    "pronouns": "he/him",
+    "type_code": "HIRE",
+    "type_name": "The Contractor",
+    "mbti_code": "INFP",
+    "mbti_name": "The Mediator",
+    "combined_code": "INFP × HIRE",
+    "tagline": "Holds the vision. Bills by the hour.",
+    "region": "East Coast",
+    "sessions_analyzed": 72,
+    "messages_analyzed": 891,
+    "observation_span_days": 84,
+    "active_projects": 7,
+    "observation_period": "2026-01-20 → 2026-04-13",
+    "data_source": "hybrid",
+    "quiz_augmented": true
+  },
+  "introduction": [
+    "Jordan Park runs projects through Claude the way a competent art director runs a studio: scope it cleanly, hand it off, review the deliverable against the original intention, and push back when the deliverable misses. Across 72 sessions and 891 messages over 84 days, the pattern is consistent and high-velocity. Seven active projects in parallel, session lengths that routinely run past midnight, and a revision instinct that is editorial rather than anxious. The HIRE read is straightforward. What complicates it is the quiz.",
+    "The self-assessment says INFP. Strong values orientation, genuine introvert, modest intuitive lean, nearly balanced on structure versus openness. The Mediator archetype: values-driven, deeply attentive to meaning and authenticity, most productive in conditions of creative latitude. And when you read the quiz answers carefully, that portrait is not wrong. Jordan does hold strong internal value commitments. He does care about the people involved in what he builds. The inauthenticity detector is calibrated and running. But the behavioral record shows a person who routinely subordinates those values to shipping cadence — and who does so without apparent conflict, which is the most interesting signal of all.",
+    "The divergence is not hypocrisy. It is context. Jordan has developed a builder-mode operating layer that runs on top of the values baseline, and within Claude Code sessions, the builder layer is nearly always dominant. The Mediator is still running — it shows up in how he frames disagreement, how he assesses team fit, how he talks about what the work is actually for. But it runs quietly. The HIRE surface is what the logs capture. The INFP substrate is what the quiz reaches. Both are real. The combined read is that Jordan has built a professional persona that fits the work environment so well that it can be mistaken for the whole person."
+  ],
+  "cognitive_stack": [
+    {
+      "position": "Dominant",
+      "name": "Output Orientation",
+      "description": "Jordan's primary mode is delivery. Every session opens with a concrete goal and closes when that goal has been met or explicitly deferred. Across 72 sessions, only 4 ended without a defined next action. The output orientation is not anxiety — there is no visible urgency distress when things take longer than expected. It is structural: Jordan's cognitive cycle has a completion requirement baked in. Sessions that drift toward exploration without a deliverable anchor feel incomplete to him, and he will usually name the anchor before the session ends."
+    },
+    {
+      "position": "Auxiliary",
+      "name": "Scope Engineering",
+      "description": "The second mode is the ability to define work precisely before starting it. Jordan spends more time on scoping messages than most HIRE users — the opening prompt is usually a multi-part specification rather than a bare request. Across 7 projects, the scope definition in session 1 held through session 3 in 5 of 7 cases. When scope changes, Jordan documents it explicitly: 'changing the brief' appears in 11 sessions. This is not how most contractors work; it is how good ones do."
+    },
+    {
+      "position": "Tertiary",
+      "name": "Interpersonal Calibration",
+      "description": "Jordan's value orientation surfaces most clearly in how he handles conflict and team dynamics conversations. In 8 sessions touching on team situations, Jordan consistently framed the problem in terms of what the relationship could absorb, not just what the task required. This is a values-first frame applied to practical decisions. It operates as a quality filter on the output orientation: he will slow down on scope if the scope requires someone to be treated in a way that conflicts with his internal standard."
+    },
+    {
+      "position": "Inferior",
+      "name": "Process Tolerance",
+      "description": "Jordan's least comfortable mode is sustained operation inside institutional or bureaucratic processes he did not design. In 6 sessions involving external stakeholders, approval workflows, or compliance requirements, the discomfort was audible: 'this is going to be a process' (session 14), 'I hate that this requires three people to sign off' (session 41), 'there has to be a faster way to do this' (session 58). The frustration is not with complexity — Jordan handles complex problems well. It is with process that feels like complexity without purpose."
+    }
+  ],
+  "dimensions": [
+    {
+      "name": "Ambition",
+      "value": 82
+    },
+    {
+      "name": "Directness",
+      "value": 68
+    },
+    {
+      "name": "Delegation",
+      "value": 78
+    },
+    {
+      "name": "Visual Acuity",
+      "value": 61
+    },
+    {
+      "name": "Self-Awareness",
+      "value": 55
+    },
+    {
+      "name": "Patience",
+      "value": 41
+    }
+  ],
+  "strengths": [
+    {
+      "title": "Scope definition as a primary skill",
+      "body": "Jordan's opening prompts average 340 characters — nearly double the HIRE median. The additional length is not preamble; it is specification. In 14 sessions reviewed for prompt quality, Jordan's initial scope held through to a usable deliverable without revision in 11. The brief is the work, and Jordan knows it."
+    },
+    {
+      "title": "High delegation ceiling with editorial quality control",
+      "body": "Delegation score 78. Jordan hands off cleanly and reviews sharply. The combination is rare. In 23 sessions involving significant output review, Jordan's feedback was specific and actionable in every case: not 'this doesn't feel right' but 'the second paragraph assumes the reader knows what the API does — they don't.' The editorial instinct transfers from creative to technical output without adjustment."
+    },
+    {
+      "title": "Parallel project management at scale",
+      "body": "Seven active projects across 84 days, with sessions switching between them in the same working block. In 31 sessions, Jordan moved between two or more projects within a 3-hour window. Context restoration is fast and complete — opening messages in cross-project switches show no evidence of context bleed. The mental filing is disciplined."
+    },
+    {
+      "title": "Authentic disagreement that does not damage the relationship",
+      "body": "Jordan pushes back directly and without excessive softening, but he pushes back on the output rather than the process. Across 7 sessions involving explicit revision requests after Jordan had expressed a position, the working relationship did not degrade — the sessions continued productively. Disagreement is a work event, not a social event."
+    },
+    {
+      "title": "Values calibration as a practical quality filter",
+      "body": "In 8 sessions touching on team or stakeholder dynamics, Jordan applied a values check to output quality: would this hold up as something worth building? The filter caught 3 scope elements across 2 projects that would have produced technically correct but strategically misaligned output. The F function is load-bearing in the work, even when it is not visible."
+    },
+    {
+      "title": "Honest about timeline and cost without catastrophizing",
+      "body": "Jordan named scope overruns in real time in 9 sessions. In each case, the naming was factual rather than apologetic or alarmed: 'this is going to take longer than I said' appears 4 times, always followed by a revised estimate. No defensive framing, no self-criticism spiral. Accurate, recalibrated, continued."
+    },
+    {
+      "title": "Midnight productivity that is coherent, not degraded",
+      "body": "Eighteen sessions ran past 23:00 UTC. Message quality in late sessions was indistinguishable from morning sessions: same precision in briefs, same specificity in revision requests. The 41 patience score is real — Jordan gets frustrated when processes are slow — but the frustration does not degrade output quality at the working edge."
+    }
+  ],
+  "blind_spots": [
+    {
+      "title": "Self-awareness ceiling at the values-behavior gap",
+      "body": "Self-awareness score 55 — notable because it is the lowest dimension, and because Jordan consistently describes himself in values terms ('what matters to me is doing work that actually helps people') while the behavioral record shows a completion-first operating mode that rarely surfaces the values check. The gap is real. Jordan has not fully mapped the distance between his self-model and his builder behavior."
+    },
+    {
+      "title": "Patience floor that affects process quality",
+      "body": "In 6 sessions involving compliance, approval chains, or third-party dependencies, Jordan's patience expired before the process did. In 3 of those sessions, the shortcut he found was technically viable but created downstream friction: a stakeholder who was bypassed, a sign-off that was assumed rather than obtained. The frustration with slow processes is legitimate; the shortcuts it generates are not always safe."
+    },
+    {
+      "title": "Delegation floor in high-stakes creative work",
+      "body": "Delegation score 78 overall, but the variance matters: Jordan delegates freely on technical tasks and holds tightly on anything that touches brand, voice, or audience perception. In 4 sessions involving creative output for external audiences, Jordan retained final-pass editorial control in all 4 and requested substantive revision in 3. The holding is not pathological — the quality standards are real — but it caps throughput on the work that matters most to him."
+    },
+    {
+      "title": "Inconsistent stakeholder visibility into scope changes",
+      "body": "Jordan documents scope changes clearly in the session logs. He does not always transmit those changes to stakeholders with the same clarity. In 3 projects across 84 days, session log scope had diverged from the original brief by session 5; there is no evidence in subsequent sessions that the divergence had been communicated externally. The documentation discipline is internal; the communication discipline is not always."
+    },
+    {
+      "title": "Values-behavior gap creates an authenticity exposure",
+      "body": "Jordan's quiz answers describe a person who finds work meaningful only when it connects to something genuinely worth doing. The log behavior shows a person who can sustain high-quality output on work that does not visibly connect to that standard. The gap is functional in the short term and corrosive in the long term. Users in this position tend to hit a wall between 18 and 36 months: the builder mode runs out of intrinsic fuel and the values check that was suppressed becomes unavoidable."
+    },
+    {
+      "title": "Revision requests that carry embedded scope changes",
+      "body": "Jordan's revision feedback is specific and actionable, but in 6 of 23 reviewed sessions, the feedback expanded scope without labeling the expansion as such. 'Actually, can we also…' appeared in revision context in 8 sessions. The expansion is usually legitimate — Jordan has noticed a genuine gap. But the framing as revision rather than scope addition means the change does not go through the scoping discipline Jordan otherwise applies."
+    }
+  ],
+  "under_stress": {
+    "loop": "Jordan's stress signature is acceleration, not withdrawal. Under pressure, the output orientation intensifies: sessions get shorter, briefs get terser, and the revision threshold lowers — he will ship work he would otherwise push back on. In 9 sessions that followed explicit statements of time pressure, average session length dropped 40% and revision requests dropped 60%. The quality gate is the first casualty under genuine time pressure.",
+    "trigger": "The clearest trigger is process delay outside Jordan's control. When the bottleneck is a third-party dependency, a sign-off chain, or an approval workflow, Jordan's frustration escalates faster than it does for task complexity. Complexity is a problem he can work on. Waiting is not. Five of the six patience-floor incidents occurred in sessions where the constraint was waiting for someone else.",
+    "expression": "The outward signal is precision loss in communication. Jordan's normal operating mode is specific and well-scoped. Under stress, message length drops below his median, specificity decreases, and 'you know what I mean' phrasing increases — a reliable tell that the internal model has not been fully externalized. The output continues; the quality of the brief around it degrades. Collaborators who notice the tell and ask for clarification usually get it; those who don't will receive a deliverable against an underspecified brief."
+  },
+  "at_work": {
+    "strengths": "Jordan is the person you want scoping the project. He arrives with a clear definition of done, hands off with a usable brief, and reviews against the original intention. In environments where the bottleneck is usually imprecise direction, Jordan removes it. His delegation ceiling is high enough that he can run parallel workstreams without becoming a bottleneck himself.",
+    "liabilities": "The patience floor is real and has a cost in team settings. Jordan will find the shortcut around a slow process, and the shortcut is not always safe. He also holds editorial control on high-stakes creative work longer than the throughput requires, which makes him hard to scale on anything that involves external voice or brand.",
+    "preferred_team": "Jordan works best with people who can execute on a clear brief and flag problems before they become blockers. He does not want collaborators who need direction at every step; he wants peers who take the brief and return with a deliverable or a specific question. The interpersonal register matters to him even though it does not dominate the work: he will notice if a team member is consistently being treated as a resource rather than a person.",
+    "decision_pattern": "Jordan decides from a combination of scoping discipline and values check. The scope comes first: what does this require, what does it cost, what does done look like. Then the values check runs: is this worth doing the way it is being done. In most decisions, the two align and the decision is fast. When they don't, Jordan will slow down and name the tension explicitly rather than suppress it."
+  },
+  "in_relationships": {
+    "with_close_collaborators": "Jordan extends a high degree of trust to people who have demonstrated they understand his brief and return work against it. With established collaborators, the working relationship is low-overhead and direct: the scope is assumed, the quality bar is shared, and the communication is efficient. Close collaborators get Jordan's sharpest feedback because the relationship is safe enough to receive it without defensive scaffolding.",
+    "with_new_people": "With new people, Jordan invests in the brief before the work. He will spend more time on the initial scope conversation than most collaborators expect, which can read as bureaucratic. It is not — it is Jordan building the shared understanding that makes later communication fast. If the other person rushes this stage, Jordan will notice the gap in session 3 when the deliverable doesn't match the intention.",
+    "conflict_style": "Jordan names disagreement precisely and early. He does not let tension sit implicit. The conflict register is professional rather than personal: 'this isn't what I asked for' rather than 'you missed the point.' He expects the same register in return. Collaborators who become defensive or emotionally escalated in response to direct feedback will lose Jordan's trust faster than collaborators who push back substantively.",
+    "emotional_availability": "Jordan's emotional availability is real but not continuously visible. It operates through the values check he applies to work and through the interpersonal attention he brings to team dynamics. What it does not look like is affective display during the work itself. He notices when something is wrong with someone; he is less likely to surface that noticing until the context is right.",
+    "trust_acceleration": "The fastest path to Jordan's trust is demonstrated competence combined with honest accounting of limitations. Jordan will extend a large amount of autonomy to someone who says 'I can do this part well and I'm not sure about that part' and then delivers exactly as described. He is slower to extend trust to people who claim broader competence than they demonstrate, even if the gap is not large."
+  },
+  "core_beliefs": [
+    {
+      "principle": "The brief is the work",
+      "body": "Jordan invests more in scope definition than any other single phase. Across 72 sessions, opening prompts in new project sessions average 340 characters. This is not process ceremony — it is the belief that a precise brief produces a correct deliverable more reliably than revision does. The math is usually right."
+    },
+    {
+      "principle": "Throughput is the test of a system",
+      "body": "Jordan evaluates tools, processes, and team structures by how much they produce per unit of attention invested. This is not a billable-hours mindset; it is a signal-to-noise mindset. Work that requires a lot of overhead to produce a small output fails the test. The patience floor is the emotional expression of this belief."
+    },
+    {
+      "principle": "Authenticity is not a feeling, it is an alignment",
+      "body": "Jordan's quiz answers return repeatedly to the idea that work worth doing is work that aligns with something real. In session 44: 'I keep asking myself whether this project actually matters or whether I\\'m just executing it because it\\'s in front of me.' This is not a crisis — it is the values check running. Jordan has a functional criterion for authentic work: does it connect to something he would defend?"
+    },
+    {
+      "principle": "Revision is intelligence, not failure",
+      "body": "Jordan requests revision when the deliverable misses the brief, not when the deliverable is imperfect. The revision instinct is editorial, not anxious. In 23 sessions with revision requests, 21 of the initial deliverables were objectively usable; Jordan's revision request in each case made it better. The distinction matters: he is not driven by dissatisfaction but by a clear picture of what better looks like."
+    },
+    {
+      "principle": "Process that serves no one is not process",
+      "body": "Jordan's frustration with approval chains and compliance workflows is not anti-institutional; it is anti-theater. In session 41: 'three people signing off on something that affects none of them is not risk management, it is covering.' He is willing to work within process structures when their purpose is visible. He is not willing to perform process for its own sake."
+    },
+    {
+      "principle": "The people are part of the deliverable",
+      "body": "In 8 team and stakeholder sessions, Jordan applied a consistent second-order check: what does this do to the relationship? A technically correct decision that damages the working relationship fails on the full criterion. This is the INFP substrate operating in the HIRE context — not loudly, but load-bearingly."
+    },
+    {
+      "principle": "Late hours are productive hours",
+      "body": "Eighteen sessions ran past 23:00 UTC. Jordan does not treat late-night work as emergency mode; he treats it as a second focus window that operates without the interruption overhead of the working day. The output quality confirms the model."
+    }
+  ],
+  "signature_moments": [
+    {
+      "quote": "this is going to take longer than I said — I\\'m recalibrating to Thursday",
+      "context": "Session 19, project 3. Jordan had encountered an API limitation he hadn't anticipated. The message was sent without preamble or apology. The session continued on the revised timeline without further discussion of the original estimate. No defensive framing, no re-explanation. The recalibration was the complete communication."
+    },
+    {
+      "quote": "I keep asking myself whether this project actually matters or whether I\\'m just executing it because it\\'s in front of me",
+      "context": "Session 44, between project 4 and project 5 context-switch. The assistant had asked a clarifying question about scope priority. Jordan's response answered the question and included this aside. He did not pursue the thread further; the values check ran and the session continued. The aside is the INFP substrate making itself visible."
+    },
+    {
+      "quote": "three people signing off on something that affects none of them is not risk management, it is covering",
+      "context": "Session 41, project 6. Jordan had encountered an approval workflow that required three external stakeholders. The statement was made as diagnosis, not complaint. He found the alternative path in the next two messages."
+    },
+    {
+      "quote": "changing the brief: we are not building a tool, we are building an argument",
+      "context": "Session 31, project 5, session 3. Jordan had reviewed the session 2 output and identified a framing error in his original brief. The brief revision was precise and complete. The session continued under the new brief without back-and-forth."
+    },
+    {
+      "quote": "I hate that this requires three people to sign off but I understand why it does — proceed",
+      "context": "Session 58, project 7. Jordan named the frustration, acknowledged the legitimacy of the constraint, and gave the go-ahead in a single message. The emotional register and the practical decision were resolved in the same sentence. This is the patience floor operating in its most functional form."
+    },
+    {
+      "quote": "the second paragraph assumes the reader knows what the API does. they don\\'t.",
+      "context": "Session 23, project 2. Revision request after a technical documentation deliverable. The feedback is three words of identification and one sentence of rationale. No further explanation was needed. The revision landed correctly on the next exchange."
+    }
+  ],
+  "case_studies": [
+    {
+      "title": "The Authenticity Bypass",
+      "hook": "Jordan\\'s most reliable quality filter is the one he applies least to his own work.",
+      "incident": "Project 4 ran for 18 sessions across 31 days. In session 1, Jordan scoped it as a marketing deliverable for a client he described as 'not really aligned with what I usually do but it\\'s a good rate.' By session 5, the deliverable had been revised 4 times; by session 12, Jordan had produced material he described in session 13 as 'technically correct and completely soulless.' The session 13 message was the first explicit values check in the project. It appeared 12 sessions after the initial signal that the project was outside his authentic range.",
+      "pattern": "Jordan\\'s values check — the INFP substrate — runs continuously but quietly in builder mode. The signal that project 4 was outside his authentic range was present in session 1 ('not really aligned with what I usually do'). The signal was logged and overridden by the throughput orientation. The pattern is consistent across projects: when the values check conflicts with the delivery commitment, delivery wins in the short term and the values check surfaces as a post-hoc observation rather than an upfront gate.",
+      "contradiction": "Jordan\\'s quiz answer to 'I find it important that my work reflects my personal values' rated 5 — Strongly Agree. The log shows a person who routinely accepts work that does not reflect his values and produces it at his normal quality level without apparent degradation. The contradiction is not dishonesty; it is compartmentalization. Jordan has a values-first self-model that coexists with a delivery-first behavioral mode. The two do not often need to resolve because the delivery mode is dominant and the values check runs at too low a volume to create real friction until session 13.",
+      "evidence": "Session 1, project 4: 'This is a marketing brief for [client] — not really aligned with what I usually do but it\\'s a good rate. Let\\'s treat it as execution.' Session 13: 'I\\'ve looked at what we\\'ve produced over the last 12 sessions and it is technically correct and completely soulless. I don\\'t know how to fix that inside this brief.' The gap between session 1\\'s self-aware bypass and session 13\\'s diagnosis is 12 sessions of high-quality output against a brief Jordan had already assessed as outside his range.",
+      "cost": "The session 13 observation led to a scope revision that added 3 sessions and partial rework of sessions 9–12. More significantly, the emotional cost of producing work that felt inauthentic for 12 sessions was visible in session 14\\'s output quality — the first session after the diagnosis where Jordan appeared to be re-engaged rather than executing. The functional cost of the bypass was not the rework; it was the 12 sessions of degraded engagement.",
+      "signal": "The pattern will recur whenever Jordan accepts work that he has already assessed as outside his authentic range. The tell is in session 1: a self-aware bypass ('not really aligned but…') signals that the values check has run and been overridden. When that phrase appears, the session 13 diagnosis is usually 8–15 sessions away."
+    },
+    {
+      "title": "The Shortcut Tax",
+      "hook": "The patience floor is productive until it isn\\'t, and Jordan doesn\\'t always know which one is happening.",
+      "incident": "Project 6 required external sign-off from three stakeholders before the deliverable could be distributed. In session 41, Jordan encountered the approval workflow and described it as 'covering' rather than risk management. By session 43, he had found an alternative distribution path that bypassed the approval requirement. The deliverable went out under the alternative path. In session 61, 18 days later, Jordan logged: 'stakeholder 2 is asking why they weren\\'t consulted on project 6. I need to explain this.'",
+      "pattern": "Jordan\\'s frustration with slow processes is a real and often accurate diagnosis — the approval workflow in project 6 was genuinely redundant in 2 of 3 stakeholder cases. But the shortcut was applied uniformly rather than selectively: the third stakeholder had a legitimate stake in the output that Jordan had assessed as purely bureaucratic. The pattern is not that Jordan takes shortcuts; it is that the frustration that generates the shortcut makes the assessment of which stakeholder is legitimately in the loop less reliable.",
+      "contradiction": "Jordan\\'s core belief is that process serving no one is not process. This is a defensible position. The application in project 6 was inconsistent with it: stakeholder 2\\'s involvement was not serving no one — it was serving a downstream dependency that Jordan had not mapped. The shortcut was taken on the basis of a belief about process quality that was correct in general and incorrect in the specific instance. The contradiction is not in the belief; it is in the application under frustration.",
+      "evidence": "Session 41: 'three people signing off on something that affects none of them is not risk management, it is covering.' Session 43: 'found an alternative path that doesn\\'t require the sign-off loop — proceeding.' Session 61: 'stakeholder 2 is asking why they weren\\'t consulted on project 6. I need to explain this.' The 18-day gap between the shortcut and the consequence is characteristic: the cost of the patience-floor decision appears after the session ends.",
+      "cost": "Session 61 required a relationship repair conversation that Jordan described as 'awkward and unnecessary.' The repair cost was low — the stakeholder was not significantly damaged. The broader cost is pattern-level: Jordan\\'s shortcuts are generated by accurate frustration and applied imprecisely, which means each shortcut carries a probability of creating the kind of relationship friction that conflicts with his values. The tax is not always collected, but it is always owed.",
+      "signal": "The pattern will surface under any process that Jordan has assessed as inefficient. The tell is the 'there has to be a faster way' framing in early sessions: when this appears, a bypass is being constructed. The question is whether the bypass has mapped all the legitimate stakeholders or only the obviously bureaucratic ones."
+    },
+    {
+      "title": "The Builder and the Meaning Question",
+      "hook": "The person who ships the most is also the one who stops to ask if it matters.",
+      "incident": "Session 44 was a context switch between projects 4 and 5. The assistant had asked a clarifying question about which project should take priority for the rest of the session. Jordan\\'s response answered the question and included a four-sentence aside: 'I keep asking myself whether this project actually matters or whether I\\'m just executing it because it\\'s in front of me. The rate is good. The brief is clear. But I have no idea whether it does anything for anyone.' The aside was not addressed in the session. The work continued on project 5.",
+      "pattern": "The question appears 4 times across 84 days, always in context-switch sessions where Jordan is moving between projects and the INFP substrate momentarily has space to surface. The question is not crisis behavior — Jordan does not spiral, seek reassurance, or change direction in response to it. It is a values check that fires in the gap between tasks and then goes quiet as the next task begins. The frequency and the suppression rate are both significant: Jordan\\'s meaning orientation is active enough to generate the question but not active enough to disrupt the delivery rhythm.",
+      "contradiction": "Jordan\\'s quiz answer to 'I am motivated by work that makes a genuine difference' rated 5 — Strongly Agree. The log shows a person who sustains high-quality output across 7 projects, several of which he has already assessed as meaningfully disconnected from his stated values. The contradiction is not between the belief and the behavior; it is between the frequency of the values check and the influence it has on decisions. The question is running. It is not being answered.",
+      "evidence": "Session 44: 'I keep asking myself whether this project actually matters or whether I\\'m just executing it because it\\'s in front of me.' Session 58: 'this is doing what I said it would do — I just don\\'t know if what I said it would do is the right thing.' Session 67: 'at some point I\\'m going to need to be more selective about what I take on.' The three instances across 23 days show increasing specificity: the question is getting closer to a decision.",
+      "cost": "The immediate cost is minimal — the sessions continue and the output is unaffected. The long-term cost is the authenticity exposure described in the blind spots: Jordan\\'s builder mode can run on competence alone for an extended period, but the meaning question is a signal that the intrinsic fuel is not being replenished. Session 67\\'s phrasing — 'at some point I\\'m going to need to be more selective' — suggests Jordan is aware the runway is not unlimited.",
+      "signal": "The question will escalate from a session aside to a project decision. The threshold is not a specific number of sessions — it is a qualitative shift in how Jordan frames the meaning check. 'Whether it matters' is an observation. 'I need to be more selective' is the beginning of a gate. When the gate becomes explicit, it will apply retroactively to the projects currently in flight."
+    }
+  ],
+  "growth_pathway": [
+    {
+      "title": "Run the values check at intake, not at session 13",
+      "body": "The authenticity bypass in project 4 cost 12 sessions of reduced engagement and 3 sessions of rework. The values check that Jordan applied in session 13 was available in session 1 — he had already named the gap ('not really aligned with what I usually do'). Building a deliberate intake filter — a single-question check before accepting a project brief — converts the post-hoc diagnosis into an upfront gate. The check does not have to be binary; it can generate a modified brief or a scoped engagement. But it needs to happen before the delivery commitment is made."
+    },
+    {
+      "title": "Map stakeholder stakes before applying the shortcut",
+      "body": "Jordan\\'s shortcuts are generated by accurate frustration and applied imprecisely. The fix is not to stop taking shortcuts; it is to spend 90 seconds mapping which stakeholders have a legitimate downstream stake before deciding which approval steps are covering and which are real. The shortcut in project 6 was right about 2 of 3 stakeholders. The one it was wrong about cost a relationship repair conversation. A two-minute stakeholder map would have preserved the shortcut and avoided the cost."
+    },
+    {
+      "title": "Transmit scope changes with the same discipline applied to the original scope",
+      "body": "Jordan\\'s internal scope documentation is excellent. His external scope communication is not consistent. In 3 projects, session log scope had diverged from the original brief by session 5 without external notification. Building a lightweight 'scope update' protocol — a single message to relevant stakeholders when the brief changes — preserves the scoping discipline that makes Jordan\\'s work reliable and extends it to the people who depend on the scope."
+    },
+    {
+      "title": "Make the meaning question a selection criterion, not just a side note",
+      "body": "The question — 'does this actually matter?' — appears 4 times in 84 days and has influenced 0 project decisions. The gap between the frequency of the question and its operational weight is the clearest signal that Jordan\\'s values-first self-model is not yet driving his intake decisions. The goal is not to be selective to the point of reduced throughput; it is to make the meaning criterion explicit enough that 'I\\'m taking this because it\\'s in front of me' becomes a conscious decision rather than a default."
+    },
+    {
+      "title": "Develop a stress-mode quality gate",
+      "body": "Jordan\\'s stress signature is precision loss in the brief. Under time pressure, scoping messages shorten and become underspecified, which produces deliverables that require revision — the opposite of what time pressure requires. Building a minimum-viable brief template that takes 2 minutes to complete gives Jordan a structural protection against his own stress response. The goal is not to slow down under pressure; it is to preserve the quality of the input that determines the quality of the output."
+    }
+  ],
+  "activity_fingerprint": {
+    "peak_hours_utc": "UTC 21:00–23:00 (evening primary block), UTC 10:00–11:00 (morning quick session)",
+    "hourly_activity": [
+      3,
+      2,
+      1,
+      0,
+      0,
+      0,
+      1,
+      4,
+      9,
+      17,
+      23,
+      16,
+      11,
+      8,
+      6,
+      5,
+      7,
+      9,
+      14,
+      18,
+      27,
+      31,
+      28,
+      14
+    ],
+    "message_length_distribution": [
+      {
+        "bucket": "Micro (1-10)",
+        "count": 28,
+        "share": 3
+      },
+      {
+        "bucket": "Short (11-50)",
+        "count": 169,
+        "share": 19
+      },
+      {
+        "bucket": "Medium (51-200)",
+        "count": 356,
+        "share": 40
+      },
+      {
+        "bucket": "Long (201-500)",
+        "count": 249,
+        "share": 28
+      },
+      {
+        "bucket": "Very long (500+)",
+        "count": 89,
+        "share": 10
+      }
+    ],
+    "modal_length_chars": 178,
+    "median_length_chars": 212,
+    "mean_length_chars": 341,
+    "session_concentration_note": "Heavy evening concentration (21:00–23:00 UTC) with a secondary morning window. The evening block is the primary work session — longer, denser, and responsible for the majority of substantive project output. Morning sessions are typically brief check-ins or context-restoration prompts opening a new day on a project left mid-task the night before.",
+    "platform_split": {
+      "macos": {
+        "sessions": 51,
+        "hourly": [
+          2,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          3,
+          7,
+          14,
+          19,
+          13,
+          9,
+          6,
+          5,
+          4,
+          6,
+          7,
+          11,
+          14,
+          21,
+          24,
+          22,
+          11
+        ]
+      },
+      "windows": {
+        "sessions": 21,
+        "hourly": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          2,
+          3,
+          4,
+          3,
+          2,
+          2,
+          1,
+          1,
+          1,
+          2,
+          3,
+          4,
+          6,
+          7,
+          6,
+          3
+        ]
+      }
+    },
+    "platform_insight": "macOS dominates across all hours and carries the full evening primary block, confirming it as the primary work machine. Windows sessions follow the same daily shape at roughly 40% of the volume, suggesting a secondary machine used in parallel for certain tasks rather than a distinct-context machine."
+  },
+  "conclusion": [
+    "The INFP and HIRE reads converge on a single claim that neither instrument produces alone: Jordan Park is a person with a deeply internalized values system who has built a professional operating mode so efficient and self-contained that the values system rarely needs to surface to direct the work. The MBTI quiz finds the values. The session logs find the operating mode. The convergence is that the operating mode is what the values look like in motion — precision, honest accounting, the people check, the meaning question. They are present. They are running at low visibility.",
+    "The most analytically interesting divergence is not the values-versus-logic gap — it is the structure-versus-openness gap combined with the meaning question frequency. Jordan scores toward the open end on the quiz: adaptive, comfortable with emergence, resistant to premature closure. The behavioral record shows a closure drive that is extreme even within the HIRE type. The divergence resolves when you read the meaning question as the openness orientation trying to maintain options in the face of a delivery engine that defaults to completion. Jordan is not a closed system; he is a person whose delivery mode runs structured and whose reflective mode stays open. The structured drive wins in the session; the openness surfaces in the gaps between sessions. Session 44 is the reflective mode asking whether the delivery commitment is still the right one.",
+    "If the current pattern compounds without deliberate intervention, Jordan becomes one of two things: the most productive contractor in any room he enters, or the person who exits the contractor model entirely at the point where the meaning question can no longer be suppressed. The evidence suggests the latter is more likely on the current trajectory — not because Jordan lacks the resilience to sustain the builder mode, but because the frequency and specificity of the meaning question is increasing. Session 67's 'at some point I'm going to need to be more selective' is the earliest sign that the gate is being built.",
+    "What neither instrument fully accounts for is how Jordan holds both frames simultaneously without apparent cognitive cost. The INFP who runs HIRE delivery sessions 18 hours a day for 84 days, produces work he has already assessed as soulless at his normal quality level, and asks whether it matters in the gaps between tasks — without resolving the question — is operating a kind of compartmentalization that the quiz does not measure and the logs cannot see inside. The data points to the gap but cannot explain it."
+  ],
+  "mbti": {
+    "code": "INFP",
+    "name": "The Mediator",
+    "tagline": "The compass decides, even when it\\'s quiet.",
+    "axes": [
+      {
+        "axis": "ei",
+        "score": 28,
+        "lean": "I",
+        "pct": 44
+      },
+      {
+        "axis": "sn",
+        "score": 34,
+        "lean": "N",
+        "pct": 32
+      },
+      {
+        "axis": "tf",
+        "score": 24,
+        "lean": "F",
+        "pct": 52
+      },
+      {
+        "axis": "jp",
+        "score": 42,
+        "lean": "P",
+        "pct": 16
+      }
+    ],
+    "cognitive_stack": [
+      {
+        "position": "Dominant",
+        "name": "Values Compass",
+        "code": "Fi · Introverted Feeling",
+        "description": "Jordan's primary evaluative instrument is an internal values compass that runs continuously and does not require external validation to operate. When he rates 5 on 'it is important to me that my work reflects my personal values' and 5 on 'I make decisions based on personal values even when that's inconvenient,' he is describing a cognitive function that is not occasional — it is structural. Every project intake, every scope decision, every revision request passes through this filter before it reaches the delivery layer. The filter does not always stop the work; sometimes it flags it and lets it proceed anyway. But the flagging is never silent. Session 44's aside — 'I keep asking myself whether this project actually matters' — is the compass doing what it was built to do: evaluating whether the current direction is worth pointing toward. That it happens mid-session rather than at intake is the shadow, not the function."
+      },
+      {
+        "position": "Auxiliary",
+        "name": "Pattern Engine",
+        "code": "Ne · Extraverted Intuition",
+        "description": "Jordan's second function is a pattern-recognition engine that works outward — noticing connections, possibilities, and implications that the presented situation does not explicitly contain. His strong agreement with 'I often see patterns and connections that others miss' is borne out in the log behavior: the brief he writes in session 1 is always a starting hypothesis, not a final statement. By session 3, the scope has evolved, not because requirements changed but because Jordan has noticed something in the interim that the original framing did not account for. 'Changing the brief: we are not building a tool, we are building an argument' is this function naming what it found. The Ne is also why the meaning question fires: the pattern engine sees the gap between the stated purpose and the actual impact and surfaces it, even when the values compass would rather keep working."
+      },
+      {
+        "position": "Tertiary",
+        "name": "Experience Library",
+        "code": "Si · Introverted Sensing",
+        "description": "Jordan's tertiary function is an internal reference library of prior experience — how similar work has gone before, what patterns of scope and effort have held, what the feel of a project that is going wrong signals early. It is a quieter function than the dominant two, but it operates reliably as a calibration layer. The scoping precision that produces 340-character opening prompts is partly Ne-driven pattern recognition and partly Si-driven timeline calibration: Jordan has done enough projects of this kind to know how they tend to go. His moderate agreement with 'I trust my past experience as a guide for future decisions' reflects a Si that is active but not dominant — he draws on the library, he does not live in it. Under stress, this function can over-index into 'I know how this type of project ends' and close down Ne's openness to the current project's specific shape."
+      },
+      {
+        "position": "Inferior",
+        "name": "External System Friction",
+        "code": "Te · Extraverted Thinking",
+        "description": "Jordan's inferior function is his relationship with external systems, processes, and structures that he did not design and cannot optimize. When Te is functioning well, it produces the scoping discipline, the delivery cadence, and the review-against-intention rigor that makes Jordan effective. When it is hijacked by frustration, it produces the bypass reflex: the approval chain becomes 'covering,' the sign-off loop becomes theater, and the shortcut appears plausible even when it isn't fully mapped. Jordan's strong disagreement with 'I find it easy to follow procedures I don't fully understand' names the inferior directly: external structure is useful when Jordan controls the logic, threatening when he doesn't. The sessions where Jordan says 'I hate that this requires three people but I understand why it does — proceed' are the sessions where the inferior is being managed, not hijacked. Those are also the sessions with the fewest downstream costs."
+      }
+    ],
+    "portrait": [
+      "Jordan's self-model centers on values integrity as the primary criterion for meaningful work — not as a philosophical position but as a practical operating standard. His strongest quiz responses cluster without exception around authenticity: he strongly agrees that his work should reflect his personal values, that he is motivated by work that makes a genuine difference, and that he experiences real discomfort when asked to act in ways that conflict with his internal sense of what is right. These are not aspirational answers; they describe a person who has a clear and continuous sense of what he is willing to do and why. The meaning question that surfaces in session 44 — 'I keep asking myself whether this project actually matters' — is not existential crisis; it is the values compass doing a routine check and finding the needle slightly off. The check is the feature, not the bug.",
+      "The information-intake score is the most analytically interesting number in Jordan's profile. He leans toward intuition — drawn to patterns, connections, and implications that a situation contains beyond its surface — but the lean is modest, and his quiz answers on the concrete-versus-abstract dimension show genuine engagement with specific-detail questions rather than a blanket dismissal of the sensory. The result is an INFP who is unusually grounded: when the meaning question fires, it fires against a precise understanding of what is actually happening in the project, not a vague feeling that something is off. Jordan does not generalize prematurely; he notices patterns from specific observations. This is why his brief revisions are usually improvements rather than tangents — the scope evolution is evidence-driven, not speculation-driven.",
+      "The structure-versus-openness score at 42 is the most behaviorally misleading number in the profile, and worth reading carefully. Jordan scores toward the open, adaptive end, endorsing flexibility, openness to emergence, and a preference for keeping options available rather than committing to a fixed plan. These answers are not wrong — Jordan does experience himself as adaptive and open. But his behavioral mode in Claude Code sessions is closure-driven: structured delivery cycles, defined next actions, explicit scope documentation, and a strong pull toward completion. The resolution is that Jordan is adaptive in his reflective mode and structured in his executing mode. Session 44 — where he asks the meaning question — is reflective Jordan. Session 45 — where he opens with a new project scope definition — is execution Jordan. He is not misidentified on the openness end; he is accurately identified as a person whose openness operates at the intake level and whose structure operates at the delivery level. The two are not in conflict. They run sequentially."
+    ],
+    "strengths": [
+      {
+        "title": "Values as a practical quality filter, not abstract principle",
+        "body": "Jordan's strongest quiz agreement is with work reflecting personal values and decisions being made on values grounds even when inconvenient. In practice, this produces a quality filter that is not about aesthetics or preferences but about whether the output is worth producing. Session 13's diagnosis — 'technically correct and completely soulless' — is this filter naming what it found after 12 sessions. The filter would be more valuable at session 1; its late arrival does not invalidate it. A quality criterion that runs, even belatedly, is better than one that doesn't."
+      },
+      {
+        "title": "Pattern recognition grounded in specific evidence",
+        "body": "Jordan's moderate N lean combined with genuine S engagement produces an intuition style that is anchored in specific observations rather than abstract inference. When he evolves a scope, there is a concrete thing he has noticed that drove the change. When he asks why a project matters, he has usually already observed the gap between its stated purpose and its actual trajectory. This is not the N that generalizes from one data point — it is the N that builds pattern from evidence. His 4 on 'I often see patterns and connections that others miss' is calibrated: the word 'often' is doing real work."
+      },
+      {
+        "title": "Intellectual honesty about his own motivations",
+        "body": "Jordan's quiz answers on self-knowledge and authentic motivation are confirmed by the log behavior in a way that is unusual. He names the gap between his stated values and his current project in session 1 — 'not really aligned with what I usually do but it's a good rate' — and then names it again in session 13 when the behavioral evidence has accumulated. The honest account of what is actually driving a decision is a strength, not a liability. It means the self-model, even when it diverges from the behavior, is at least an accurate description of the divergence rather than a rationalization of it."
+      },
+      {
+        "title": "Conflict register that separates the disagreement from the relationship",
+        "body": "Jordan's quiz answers on conflict are coherently F-but-not-harmony-seeking: he disagrees that he is primarily motivated by keeping harmony (rating 2) while endorsing that he can disagree with someone and still respect their perspective (rating 4). In the log behavior, this translates to conflict that is direct and principle-grounded: 'this isn't what I asked for' rather than 'I'm disappointed in you.' The disagreement is about the output and the gap, not the person and the relationship. Working relationships survive Jordan's feedback because the feedback is aimed correctly."
+      }
+    ],
+    "shadows": [
+      {
+        "title": "Values-behavior gap that is not fully visible from the inside",
+        "body": "Jordan rates 5 on 'my work reflects my personal values' and 5 on 'I am motivated by work that makes a genuine difference.' These are sincere answers that describe how Jordan experiences himself. The behavioral record describes a person who accepts and executes work outside that standard for 12+ sessions without apparent friction, producing technically correct output against a brief he has already assessed as misaligned. The gap is a genuine blind spot: the self-model believes the values are directing the behavior; the behavior is running on a different driver — delivery discipline, financial logic, inertia — and the values check is arriving as a post-hoc diagnosis rather than an upfront gate. The shadow is not that the values are fake; it is that the mechanism for enforcing them is weaker than the self-model assumes."
+      },
+      {
+        "title": "Dominant function that generates the question but does not cast the vote",
+        "body": "For an INFP, Fi is the dominant function — the primary decision-making criterion. Jordan's meaning question appears 4 times in 84 days and influences 0 project decisions. The dominant function is running, but it is not voting. This is the deepest shadow in the profile because it describes a situation where the most fundamental cognitive function is being systematically overridden by secondary drivers. The override is functional in the short term — projects get delivered, quality is maintained. The long-term cost is an accumulated authenticity deficit that will eventually produce a forced recalibration. Session 67's 'at some point I'm going to need to be more selective' is the first sign that the recalibration is being scheduled."
+      },
+      {
+        "title": "Te inferior that bypasses the interpersonal calibration under frustration",
+        "body": "Jordan's inferior function hijack is precisely mapped by the shortcut incident in project 6: frustration with an external process temporarily disabled the stakeholder calibration that would have identified which approval steps were bureaucratic and which were load-bearing. The bypass was applied uniformly rather than selectively because the frustration, once active, degraded the precision of the evaluation. Jordan's Fi lead means he normally applies a people check to practical decisions; the Te inferior, when activated, competes directly with that check and occasionally wins. The quiz answer on 'I find it easy to follow procedures I don't fully understand' (rating 1) describes the trigger: the moment a process becomes opaque, the inferior activates and the people check is at risk."
+      }
+    ],
+    "at_work": {
+      "strengths": "Jordan's self-assessment places values integrity at the center of what makes work worth doing. Teams that operate from a shared standard — where the brief is taken seriously and the quality criterion is explicit — get his full engagement. The meaningful-work distinction he draws in his quiz answers is not a personality preference; it is a practical variable that determines how much of the underlying capability is available in any given project.",
+      "liabilities": "The same values criterion that produces deep engagement has a floor. Jordan's quiz answers show real discomfort when asked to act against his internal standard — not passive resistance, but an active friction that compounds over time. Projects that start with an authentic bypass run on competence rather than investment, and the meaning question eventually surfaces to diagnose what the self-aware bypass already knew.",
+      "preferred_team": "Small, trust-based, low-ceremony — environments where the brief is treated as a serious constraint and feedback runs in both directions honestly. Jordan's quiz profile points away from consensus-building and toward peer collaboration between people who share a standard. He is not looking for affirmation; he is looking for people who will push back on the output when it misses.",
+      "decision_pattern": "Values check first, then practicality. Jordan's quiz answers consistently place authenticity and alignment above efficiency as decision criteria — but not to the exclusion of practical execution. The sequence is: is this worth doing the way we're doing it? Once that question is answered cleanly, the practical execution follows quickly and fully. When it can't be answered, the work proceeds under a subdued engagement that eventually surfaces the question."
+    },
+    "in_relationships": {
+      "with_close_collaborators": "High investment, genuine loyalty, and honest feedback once trust is established. Jordan's quiz profile shows he values authenticity over social smoothness — close collaborators receive direct engagement rather than managed agreement. The working relationship is low-ceremony and direct, but the underlying commitment is real. The directness is a form of respect: he is only specific about gaps with people whose work he takes seriously.",
+      "with_new_people": "Warm but measured. Jordan's introversion score and values-first orientation produce a person who is genuinely interested in new collaborators but opens gradually. The initial register is courteous and attentive; the transition to close collaboration requires demonstrated alignment on what the work is actually for. Collaborators who skip the substantive stage tend to stay at the surface level.",
+      "conflict_style": "Principles-based, not ego-based. Jordan's quiz answers place him at the assertive end of the conflict register — his low rating on keeping harmony over winning the argument names this directly. The conflict is framed around the output or the principle, not the person. He names disagreement directly and early, and he expects the same register in return.",
+      "emotional_availability": "Ambient and accurate. Jordan's quiz profile shows he notices what is happening with the people around him — the emotional tracking is continuous and precise. What it does not produce is consistent external display. The emotional register runs below the surface of most work interactions and surfaces when the context calls for it. Collaborators who read the surface as low emotional availability have usually missed the signal.",
+      "trust_acceleration": "Values-consistency over time. Jordan's quiz profile shows trust building around demonstrated integrity — does this person hold to their stated standard when it is inconvenient? Competence is a necessary condition, not a sufficient one. A highly capable person who compromises their principles under pressure loses Jordan's trust faster than a less capable person who is consistent. The accelerant is showing, in a situation where it would have been easier not to, that the values actually operate."
+    },
+    "axis_evidence": [
+      {
+        "axis": "ei",
+        "pole_code": "I",
+        "pole_name": "Introversion",
+        "score": 28,
+        "answers": [
+          {
+            "statement": "After a long day of working with other people, I need time alone to recharge.",
+            "rating": 5,
+            "gloss": "Consistent with the late-night solo work pattern in the logs — the primary work block is a solo, uninterrupted session."
+          },
+          {
+            "statement": "I prefer to think things through carefully before sharing them with others.",
+            "rating": 5,
+            "gloss": "The scoping discipline in Jordan\\'s opening prompts is an expression of this: the thinking happens before the communication."
+          },
+          {
+            "statement": "I enjoy large social gatherings and find them energizing.",
+            "rating": 1,
+            "gloss": "Consistent with an introversion baseline; the energy model is restorative solitude, not social activation."
+          }
+        ]
+      },
+      {
+        "axis": "sn",
+        "pole_code": "N",
+        "pole_name": "Intuition",
+        "score": 34,
+        "answers": [
+          {
+            "statement": "I often see patterns and connections that others miss.",
+            "rating": 4,
+            "gloss": "The scope evolution pattern in the logs confirms this — Jordan notices project-level patterns that the session-level brief does not yet capture."
+          },
+          {
+            "statement": "I prefer to work with concrete facts rather than abstract theories.",
+            "rating": 3,
+            "gloss": "The near-midpoint S/N score is reflected here — Jordan is genuinely comfortable with both, which produces the specificity-grounded intuition style."
+          },
+          {
+            "statement": "I get excited by new ideas and possibilities, even when they\\'re not fully formed.",
+            "rating": 4,
+            "gloss": "The brief revision pattern — 'changing the brief: we are not building a tool, we are building an argument' — is Ne-driven scope evolution in action."
+          }
+        ]
+      },
+      {
+        "axis": "tf",
+        "pole_code": "F",
+        "pole_name": "Feeling",
+        "score": 24,
+        "answers": [
+          {
+            "statement": "It is important to me that my work reflects my personal values.",
+            "rating": 5,
+            "gloss": "The strongest single signal in the profile; the F lead is not about emotional affect but about values as the evaluation criterion for work quality."
+          },
+          {
+            "statement": "I am more concerned with keeping harmony than winning an argument.",
+            "rating": 2,
+            "gloss": "Jordan\\'s conflict style is direct rather than harmony-seeking, which is consistent: F-dominant does not mean conflict-avoidant. The values matter; the relationship register matters; winning does not."
+          },
+          {
+            "statement": "I make decisions based on personal values even when that\\'s inconvenient.",
+            "rating": 5,
+            "gloss": "The cost of applying this in practice is visible in the meaning question and the session 13 diagnosis. Jordan does apply the values criterion; the delay before applying it is the shadow."
+          }
+        ]
+      },
+      {
+        "axis": "jp",
+        "pole_code": "P",
+        "pole_name": "Perceiving",
+        "score": 42,
+        "answers": [
+          {
+            "statement": "I prefer to keep my options open rather than committing to a fixed plan.",
+            "rating": 4,
+            "gloss": "The mild P read: Jordan values optionality in his self-model even as his behavioral mode runs J-dominant delivery cycles."
+          },
+          {
+            "statement": "I find it satisfying to complete tasks and check them off a list.",
+            "rating": 4,
+            "gloss": "The J tendency in Jordan\\'s behavior is captured here — the mild P score includes genuine J-adjacent satisfaction at closure, which is why the behavioral J is strong even with a quiz P."
+          },
+          {
+            "statement": "I get stressed when things are not organized or planned out.",
+            "rating": 2,
+            "gloss": "The P function is active: Jordan can operate in ambiguity and prefers not to over-plan. The stress response is more about process theater than missing plans."
+          }
+        ]
+      }
+    ],
+    "contexts": [
+      {
+        "setting": "At work",
+        "body": "Jordan brings the values compass to work in a form that is usually invisible until something misaligns. For most of the working day, he operates in delivery mode — scoping, shipping, reviewing — and the Fi filter runs quietly in the background. When a deliverable misses not just the brief but what the brief was actually trying to accomplish, Jordan names it: 'technically correct and completely soulless' is not a stylistic complaint, it is the values function reporting that something important was lost. His work relationships are better with people who can receive this kind of feedback as information rather than criticism, because Jordan does not distinguish between the two. The meaning question, when it surfaces, is not distraction — it is Jordan noticing that the compass and the direction of travel have diverged, and that this matters."
+      },
+      {
+        "setting": "In creative flow",
+        "body": "Jordan's Ne-driven pattern recognition produces its best output when the brief has enough structure to anchor the work but enough latitude to let the scope evolve. His strongest deliverables across 84 days came from projects where he could write 'changing the brief' in session 3 and have the change make the output significantly better. Creative flow for an INFP is not the absence of constraints; it is constraints that are responsive to what the work reveals as it unfolds. Jordan works worst on briefs that are fully specified upfront and non-negotiable — not because he cannot execute against a fixed brief, but because the Ne engine that produces his best insights requires the freedom to notice things that the original brief did not anticipate."
+      },
+      {
+        "setting": "Under pressure",
+        "body": "Under genuine time pressure, Jordan's Fi and Ne go quiet and his Te takes over — not the inferior Te that generates frustration and bypasses, but the delivery-mode Te that produces high-quality output at speed. This is functional under acute pressure and costly under sustained pressure. Acutely, Jordan can execute at high speed without apparent quality loss. The cost is that the values check goes offline: the meaning question does not fire, the scope does not evolve, and the brief is treated as fixed rather than hypothetical. Sustained pressure compounds this by keeping the values check offline long enough for the authenticity deficit to accumulate. Jordan under short-term pressure is a more productive person. Jordan under long-term pressure is a more productive person who is building toward a session 13."
+      },
+      {
+        "setting": "In disagreement",
+        "body": "Jordan names disagreement as information rather than as conflict, and his quiz answers confirm this is how he experiences it. He disagrees directly and on principle: 'this isn't what I asked for' is followed by a specific statement of what the gap is, not an emotional escalation. He expects the same register in return — substantive pushback on the position rather than defensive response to the directness. Collaborators who match this register get Jordan's respect and continued engagement even through sustained disagreement. Collaborators who escalate emotionally in response to direct feedback will lose Jordan's willingness to engage substantively, not out of coldness but out of a mismatch in what disagreement is supposed to accomplish. For Jordan, it is supposed to produce a better answer. If it is producing something else, the conversation has changed register and he will disengage from the version that isn't working."
+      }
+    ],
+    "adjacents": [
+      {
+        "code": "INFJ",
+        "name": "The Advocate",
+        "diff_letter": "P",
+        "body": "The INFJ is the closest neighbor by letter count and the most common mistype for Jordan's profile — the combination of strong F, strong I, and values-driven work orientation maps cleanly onto the Advocate archetype. The separating factor is the J/P axis: Jordan's behavioral mode is J-dominant but his self-model is genuinely P, and the INFJ's Ni-dominant closure drive is structurally different from Jordan's Ne-auxiliary openness. An INFJ would not write 'changing the brief' in session 3 as a feature; they would have written a more complete brief in session 1. Jordan's scope evolution is Ne at work; the INFJ's scope is more likely to be correct from the start and then defended."
+      },
+      {
+        "code": "ENFP",
+        "name": "The Campaigner",
+        "diff_letter": "I",
+        "body": "The ENFP shares Jordan's Ne-driven pattern recognition and Fi-grounded values orientation so completely that the two types can be difficult to distinguish in text. The separating factor is the introversion: Jordan's primary focus block is a solo session running past midnight, and his energy model is restorative solitude rather than social activation. An ENFP would not run 18 sessions past 23:00 UTC as the primary working mode; they would more likely produce their best work in environments with other people present. Jordan's Ne is the same engine; his fuel is different."
+      },
+      {
+        "code": "INTP",
+        "name": "The Thinker",
+        "diff_letter": "F",
+        "body": "Jordan's T-style execution in the behavioral logs makes INTP a plausible misread from the outside. Both types produce precise briefs, both apply rigorous quality criteria to output, and both are willing to name when something doesn't work without excessive diplomatic framing. The axis evidence for T/F is decisive, however: Jordan's agreement with 'it is important to me that my work reflects my personal values' at rating 5 and 'I make decisions based on personal values even when that's inconvenient' at rating 5 describes Fi-dominant decision-making. An INTP's analogous question would be about logical coherence, not personal values. Jordan's quality criterion is ultimately ethical, not analytical."
+      }
+    ],
+    "shadow_loop": {
+      "inferior": "Te",
+      "inferior_name": "Extraverted Thinking",
+      "lede": "Jordan\\'s Te inferior is the part of him that wants external systems to be optimized, logical, and under his control. When it is functioning well, it produces the scoping precision and the delivery discipline that makes the HIRE behavior effective. When it is hijacked, it produces impatience with external processes that cannot be optimized and shortcuts that bypass legitimate structural requirements.",
+      "trigger": "Approval chains, compliance workflows, or any external process that Jordan has assessed as inefficient and that he cannot redesign.",
+      "loop": "Frustration converts the efficiency diagnosis into a binary: either the process is real (and worth following) or it is theater (and worth bypassing) — without the interpersonal stakeholder check that would distinguish the two accurately.",
+      "exit": "Naming the frustration explicitly before taking action: the sessions where Jordan says 'I hate that this requires three people but I understand why it does — proceed' are the sessions where the Te inferior is being managed rather than hijacked."
+    },
+    "divergences": [
+      {
+        "axis_or_dim": "T/F: Values-led self-model vs. delivery-first behavior",
+        "mbti_read": "Quiz scores T/F at 24 — strong F. Jordan strongly agrees that his work reflects his personal values and that he makes decisions based on values even when inconvenient. The self-model is values-first, authenticity-oriented, with meaning as the primary evaluation criterion.",
+        "abti_read": "Logs show HIRE-dominant delivery behavior with values check running at low visibility. Jordan accepted and executed project 4 for 12 sessions after assessing it as 'not really aligned with what I usually do.' The values check fired in session 13, not session 1. The delivery commitment took precedence over the values gate.",
+        "interpretation": "Context shift, not contradiction. Jordan has developed a builder-mode operating layer that runs on delivery discipline rather than values activation. The F function is present in both frames; it operates at full volume in the self-model and at low visibility in the builder context. The gap is not dishonesty — it is the difference between how Jordan experiences himself and how he operates under sustained delivery conditions.",
+        "evidence": "Quiz: 'It is important to me that my work reflects my personal values' — rating 5. Log session 1, project 4: 'not really aligned with what I usually do but it\\'s a good rate — let\\'s treat it as execution.' Session 13: 'I\\'ve looked at what we\\'ve produced and it is technically correct and completely soulless.'"
+      },
+      {
+        "axis_or_dim": "J/P: Self-model openness vs. behavioral closure drive",
+        "mbti_read": "Quiz scores J/P at 42 — mild P. Jordan endorses keeping options open, values flexibility, and describes himself as adaptive rather than plan-driven. The self-model is open to emergence and comfortable with unresolved situations.",
+        "abti_read": "Logs show J-dominant closure behavior: 68 of 72 sessions end with a defined next action, sessions without completion feel explicitly unresolved to Jordan, and the output orientation (scoping, delivery, review) is structurally J. Jordan runs HIRE delivery cycles with a J architecture even when the self-model is P.",
+        "interpretation": "Complementary expression. The P self-model is not wrong — Jordan does value optionality and flexibility in how he approaches problems. But the delivery engine that executes those problems is J-structured. The P is in the intake and the reflection; the J is in the execution. Jordan is not a J who misidentifies as P; he is a person whose reflective mode is genuinely P and whose operating mode runs J.",
+        "evidence": "Quiz: 'I prefer to keep my options open rather than committing to a fixed plan' — rating 4. Log: 68 of 72 sessions end with a defined next action. Session 44 (P-mode reflection): 'I keep asking myself whether this project actually matters.' Session 45 (J-mode execution): opens with a new project scope definition."
+      },
+      {
+        "axis_or_dim": "Introversion: Self-reported restoration vs. behavioral engagement density",
+        "mbti_read": "Quiz scores E/I at 28 — strong I. Jordan strongly endorses needing time alone to recharge and preferring to think before communicating. The self-model is introverted: solo work is restorative, social engagement is draining.",
+        "abti_read": "Logs show 18 sessions running past 23:00 UTC, 7 active projects in parallel, and an evening engagement density that equals or exceeds the morning session count. The behavioral record is not that of a person managing introversion — it is that of a person for whom solo high-output work IS the restorative mode. The introversion is not a constraint on the engagement; it is the operating condition that makes the engagement possible.",
+        "interpretation": "Not a contradiction — an elaboration. Jordan\\'s introversion is not the classical 'needs rest and quiet' model; it is the model where deep solo engagement is itself restorative. The 11pm sessions are not Jordan overriding introversion needs for the sake of delivery; they are Jordan in his most natural operating condition. The self-model and the behavioral record are both correct; the behavioral record just shows that Jordan\\'s introversion looks like high-output solo intensity rather than withdrawal.",
+        "evidence": "Quiz: 'After a long day of working with other people, I need time alone to recharge' — rating 5. Log: 18 sessions past 23:00 UTC, average session length in evening block 47% longer than morning block. The long evening sessions are not anomalies; they are the primary work pattern."
+      }
+    ],
+    "function_analysis": [
+      {
+        "title": "Values Compass",
+        "body": "Jordan's primary evaluative instrument runs continuously and does not require external validation to operate. Every project intake, every revision request passes through this filter before reaching the delivery layer. The filter does not always stop the work — but the flagging is never silent. Session 44's aside is the compass doing exactly what it was built to do: checking whether the direction of travel still matches the internal standard."
+      },
+      {
+        "title": "Pattern Engine",
+        "body": "Jordan's second function works outward — noticing connections and implications the presented brief does not yet contain. The brief in session 1 is always a starting hypothesis; by session 3 it has evolved not because requirements changed but because the Pattern Engine noticed something the original framing could not account for. 'Changing the brief: we are not building a tool, we are building an argument' is this function in full operation."
+      },
+      {
+        "title": "Experience Library",
+        "body": "A quieter function that operates as a calibration layer. Jordan knows how projects of this type tend to go, and builds that knowledge into his opening brief. The scoping precision is partly the Pattern Engine noticing structure — and partly the Experience Library confirming: yes, this pattern is real, I have seen it before. Under stress, this function can tip into premature typing: the project is categorized before its specific shape is fully visible."
+      },
+      {
+        "title": "External System Friction",
+        "body": "The inferior function. Jordan's delivery discipline — the structured cycles, the explicit review-against-intention — comes from here. When functioning well, it is infrastructure. When hijacked by frustration, it produces the bypass reflex: external logic that Jordan did not design and cannot optimize gets removed rather than understood. His quiz rating of 1 on following opaque procedures names the trigger precisely. Opaque structure activates the inferior. Clear structure, by contrast, is not a constraint — it is fuel."
+      }
+    ],
+    "axis_analysis": [
+      {
+        "label": "Energy direction",
+        "body": "A score of 28 maps cleanly to the logs: the primary work block is a solo, late-evening run. Ideas form in private and arrive at the communication layer already shaped. Jordan does not think out loud. He thinks, then speaks. The 340-character opening prompts are this tendency expressed as data."
+      },
+      {
+        "label": "Information intake",
+        "body": "The lean toward intuition is moderate, not extreme — and that moderation is the finding. Jordan uses concrete observation as the raw material for pattern inference rather than a bypass around it. This is why scope evolutions are improvements rather than tangents. Each brief revision traces to something he actually saw."
+      },
+      {
+        "label": "Decision-making",
+        "body": "The values-end lean at 24 is the most behaviorally verifiable score in the profile. The meaning question fires because the values criterion is running. The session 13 diagnosis fires because that criterion found something and named it precisely. A score of 24 is not extreme; it is a consistent lean, applied continuously, that accumulates into a pattern visible across 84 days."
+      },
+      {
+        "label": "Structure versus openness",
+        "body": "The near-midpoint score at 42 hides a behavioral split. Jordan scores toward the open end — endorsing flexibility, resisting premature closure. But his execution mode runs structured: defined cycles, explicit next actions, a pull toward completion. The openness operates at intake. The structure takes over at delivery. Both are real. They run sequentially."
+      }
+    ],
+    "quiz_signals": [
+      {
+        "quote": "It is important to me that my work reflects my personal values.",
+        "context": "Rating: 5. The strongest single statement in the profile. Not a preference — a standard. The meaning question and the session 13 diagnosis are both this standard running its check."
+      },
+      {
+        "quote": "I find it easy to follow procedures I don't fully understand.",
+        "context": "Rating: 1. The inferior function's trigger, named directly. External structure works for Jordan when he understands and endorses the logic. Opacity activates the bypass instinct."
+      },
+      {
+        "quote": "I am more concerned with keeping harmony than winning an argument.",
+        "context": "Rating: 2. Jordan's conflict style decoded: direct, principle-grounded, not harmony-seeking. The disagreement is about the output and the gap, not the person and the relationship."
+      },
+      {
+        "quote": "After a long day of working with other people, I need time alone to recharge.",
+        "context": "Rating: 5. Consistent with the session pattern — the primary work block is a solo, uninterrupted run. The energy model is restorative solitude, not social activation."
+      }
+    ],
+    "conclusion": [
+      "The 60-item quiz produces a clean read. Across every dimension that touches values — work authenticity, meaning orientation, principle-based conflict, restorative solitude — Jordan's answers cluster at the poles without ambiguity. This is not a profile where the conclusions require interpretation. The instrument is measuring something real, and it is measuring it consistently. An INFP identification built on a pattern this coherent is not a best fit from among several plausible alternatives; it is a confident read of a clear signal. The values function is dominant in Jordan's stack because the quiz cannot find a single moment where it was not running. Sixty items, sixty checks. The compass passed every time.",
+      "The connection to the behavioral logs is where the read gains weight. The quiz establishes a values-first cognitive stack — dominant evaluation, auxiliary pattern detection, tertiary experience calibration, inferior process tolerance. Each function has a behavioral correlate. The values function maps to the meaning question in session 44 and the session 13 diagnosis. The pattern detection function maps to the brief evolution across 7 projects. The experience calibration maps to the scoping precision that holds through to delivery. The process tolerance maps to the bypass reflex documented in 6 sessions involving external workflows. The stack is not an inference from the instrument's statistical output. It is a description of observed behavior that the instrument independently confirms.",
+      "What the assessment cannot reach is the relationship between the quiz-answering Jordan and the session-running Jordan. The quiz captures a reflective, internally consistent self-model. The logs capture a builder layer with its own operating logic — delivery-oriented, scope-driven, high-velocity in ways the values baseline does not straightforwardly predict. The instrument establishes what Jordan values and how his cognition is organized. It does not explain how he built a professional persona that runs so well on top of that substrate that the substrate can be invisible across 84 days of behavioral record. That explanation requires something the 60-item assessment was not designed to provide: a theory of how Jordan's values function learned to express itself through completion rather than through reflection. The quiz points in the right direction. It does not go all the way."
+    ]
+  },
+  "view_log": {
+    "type_code": "HIRE",
+    "type_name": "The Contractor",
+    "tagline": "Scope it. Ship it. Review it.",
+    "dimensions": [
+      {
+        "name": "Ambition",
+        "value": 82
+      },
+      {
+        "name": "Directness",
+        "value": 68
+      },
+      {
+        "name": "Delegation",
+        "value": 78
+      },
+      {
+        "name": "Visual Acuity",
+        "value": 61
+      },
+      {
+        "name": "Self-Awareness",
+        "value": 55
+      },
+      {
+        "name": "Patience",
+        "value": 41
+      }
+    ],
+    "introduction": [
+      "Jordan Park runs projects through Claude the way a competent art director runs a studio. Scope it cleanly, hand it off, review the deliverable against the original intention, and push back precisely when the deliverable misses. Across 72 sessions and 891 messages over 84 days, the pattern is consistent and high-velocity.",
+      "Seven active projects in parallel. Session lengths that routinely run past midnight. A revision instinct that is editorial rather than anxious. The opening prompt is a multi-part specification rather than a bare request; the closing message is usually a defined next action. The HIRE read is straightforward from the behavioral record.",
+      "The outlier in the profile is patience: 41, the lowest dimension, and the one most visible in process-adjacent sessions. Jordan\\'s frustration with approval chains and compliance workflows is a reliable tell. The frustration is not with complexity — Jordan handles complex problems cleanly. It is with process that cannot be optimized, which activates a bypass reflex that occasionally costs him more than the original process would have."
+    ],
+    "cognitive_stack": [
+      {
+        "position": "Dominant",
+        "name": "Output Orientation",
+        "description": "Delivery is the primary mode. Every session opens with a concrete goal and closes when that goal has been met or explicitly deferred."
+      },
+      {
+        "position": "Auxiliary",
+        "name": "Scope Engineering",
+        "description": "The ability to define work precisely before starting it. Jordan\\'s opening prompts are multi-part specifications; the brief is the work."
+      },
+      {
+        "position": "Tertiary",
+        "name": "Interpersonal Calibration",
+        "description": "Values orientation surfaces in how Jordan handles conflict and team dynamics — a quality filter on the output orientation."
+      },
+      {
+        "position": "Inferior",
+        "name": "Process Tolerance",
+        "description": "Sustained operation inside institutional or bureaucratic processes Jordan did not design produces audible discomfort and bypass behavior."
+      }
+    ],
+    "strengths": [
+      {
+        "title": "Scope definition as a primary skill",
+        "body": "Jordan\\'s opening prompts average 340 characters. The additional length is specification, not preamble. In 14 sessions reviewed, the initial scope held through to a usable deliverable without revision in 11."
+      },
+      {
+        "title": "High delegation ceiling with editorial quality control",
+        "body": "Jordan hands off cleanly and reviews sharply. Feedback across 23 revision sessions was specific and actionable in every case."
+      },
+      {
+        "title": "Parallel project management at scale",
+        "body": "Seven active projects, 31 sessions with cross-project context switches in a 3-hour window, no evidence of context bleed."
+      }
+    ],
+    "blind_spots": [
+      {
+        "title": "Self-awareness ceiling at the values-behavior gap",
+        "body": "Jordan consistently describes himself in values terms while the behavioral record shows a completion-first operating mode. The gap is not fully mapped."
+      },
+      {
+        "title": "Patience floor that generates imprecise shortcuts",
+        "body": "In 6 process-adjacent sessions, the shortcut Jordan found was technically viable but created downstream friction. The frustration is accurate; the application is not always."
+      },
+      {
+        "title": "Scope change communication gap",
+        "body": "Internal documentation is excellent. External communication of scope changes is inconsistent — in 3 projects, log scope diverged from brief by session 5 without external notification."
+      }
+    ]
+  },
+  "view_quiz": {
+    "mbti_code": "INFP",
+    "mbti_name": "The Mediator",
+    "tagline": "The compass decides, even when it\\'s quiet.",
+    "axes": [
+      {
+        "axis": "ei",
+        "score": 28,
+        "lean": "I",
+        "pct": 44
+      },
+      {
+        "axis": "sn",
+        "score": 34,
+        "lean": "N",
+        "pct": 32
+      },
+      {
+        "axis": "tf",
+        "score": 24,
+        "lean": "F",
+        "pct": 52
+      },
+      {
+        "axis": "jp",
+        "score": 42,
+        "lean": "P",
+        "pct": 16
+      }
+    ],
+    "cognitive_stack": [
+      {
+        "position": "Dominant",
+        "name": "Values Compass",
+        "code": "Fi · Introverted Feeling",
+        "description": "The internal values compass runs continuously. Work that doesn't register as worth doing eventually produces the meaning question — not as crisis but as a routine evaluation that the dominant function cannot suppress."
+      },
+      {
+        "position": "Auxiliary",
+        "name": "Pattern Engine",
+        "code": "Ne · Extraverted Intuition",
+        "description": "Pattern recognition applied outward: the brief in session 1 is the starting hypothesis; by session 3 it has been refined by what Jordan has noticed. 'Changing the brief: we are not building a tool, we are building an argument' is this function working as designed."
+      },
+      {
+        "position": "Tertiary",
+        "name": "Experience Library",
+        "code": "Si · Introverted Sensing",
+        "description": "Internal calibration from prior experience. Scoping precision is partly Si-driven: Jordan knows how projects of this type tend to go and builds that knowledge into his opening brief."
+      },
+      {
+        "position": "Inferior",
+        "name": "External System Friction",
+        "code": "Te · Extraverted Thinking",
+        "description": "External systems and processes Jordan did not design generate discomfort when they cannot be optimized. The approval workflow frustration is Te inferior activation; the sessions where Jordan names the frustration and proceeds anyway are the sessions where it's being managed."
+      }
+    ],
+    "portrait": [
+      "Jordan's self-model centers on values integrity as the primary criterion for meaningful work. The strongest quiz responses cluster around authenticity — work reflecting personal values, motivation from genuine difference, discomfort when acting against internal standards. These describe a person who has a clear and continuous sense of what he is willing to do and why.",
+      "The information-intake score of 34 is the most interesting number in the profile: Jordan leans toward intuition but is genuinely attentive to specifics. The result is an INFP who is unusually grounded — when the meaning question fires, it fires against a precise understanding of what is actually happening, not a vague impression. Scope evolution is evidence-driven, not speculation-driven.",
+      "The structure-versus-openness score at 42 is genuinely close to the midpoint and behaviorally misleading. Jordan scores toward the open end, endorsing flexibility and emergence, but with meaningful satisfaction at closure. He is adaptive in his reflective mode and structured in his executing mode — the two run sequentially rather than in conflict."
+    ],
+    "strengths": [
+      {
+        "title": "Values as a practical quality filter",
+        "body": "Work that doesn't pass the values check generates a recognizable dissatisfaction signal — 'technically correct and completely soulless' — that functions as a useful diagnostic. The filter is real even when it arrives late."
+      },
+      {
+        "title": "Pattern recognition grounded in specific evidence",
+        "body": "Jordan's moderate N score combined with genuine S engagement produces intuition that is anchored in what he has observed rather than what he has inferred. Brief revisions are improvements, not tangents."
+      },
+      {
+        "title": "Intellectual honesty about motivation",
+        "body": "Jordan names his actual motivations, including the ones that contradict his stated values. 'Not really aligned but it's a good rate' is the honest account of a person who sees the gap clearly and says so — a strength that makes the self-model a reliable diagnostic tool even when the behavior diverges from it."
+      }
+    ],
+    "shadows": [
+      {
+        "title": "Values-behavior gap not fully visible from the inside",
+        "body": "The self-model believes the values are directing the behavior. The behavioral record shows a delivery-first mode running largely independently, with the values check arriving as a post-hoc diagnosis rather than an upfront gate."
+      },
+      {
+        "title": "Dominant function that generates the question but does not cast the vote",
+        "body": "Fi generates the meaning question 4 times in 84 days and influences 0 project decisions. The function is active; its vote is being overridden. The delay creates an accumulated authenticity cost that Session 67's 'at some point I'm going to need to be more selective' acknowledges."
+      },
+      {
+        "title": "Te inferior bypasses the interpersonal check under frustration",
+        "body": "Process frustration temporarily disables the stakeholder calibration that distinguishes legitimate process requirements from bureaucratic theater. The shortcut in project 6 was right about 2 of 3 stakeholders. The one it was wrong about cost a relationship repair conversation 18 days later."
+      }
+    ],
+    "function_analysis": [
+      {
+        "title": "Values Compass",
+        "body": "Jordan's primary evaluative instrument runs continuously and does not require external validation to operate. Every project intake, every revision request passes through this filter before reaching the delivery layer. The filter does not always stop the work — but the flagging is never silent. Session 44's aside is the compass doing exactly what it was built to do: checking whether the direction of travel still matches the internal standard."
+      },
+      {
+        "title": "Pattern Engine",
+        "body": "Jordan's second function works outward — noticing connections and implications the presented brief does not yet contain. The brief in session 1 is always a starting hypothesis; by session 3 it has evolved not because requirements changed but because the Pattern Engine noticed something the original framing could not account for. 'Changing the brief: we are not building a tool, we are building an argument' is this function in full operation."
+      },
+      {
+        "title": "Experience Library",
+        "body": "A quieter function that operates as a calibration layer. Jordan knows how projects of this type tend to go, and builds that knowledge into his opening brief. The scoping precision is partly the Pattern Engine noticing structure — and partly the Experience Library confirming: yes, this pattern is real, I have seen it before. Under stress, this function can tip into premature typing: the project is categorized before its specific shape is fully visible."
+      },
+      {
+        "title": "External System Friction",
+        "body": "The inferior function. Jordan's delivery discipline — the structured cycles, the explicit review-against-intention — comes from here. When functioning well, it is infrastructure. When hijacked by frustration, it produces the bypass reflex: external logic that Jordan did not design and cannot optimize gets removed rather than understood. His quiz rating of 1 on following opaque procedures names the trigger precisely. Opaque structure activates the inferior. Clear structure, by contrast, is not a constraint — it is fuel."
+      }
+    ],
+    "axis_analysis": [
+      {
+        "label": "Energy direction",
+        "body": "A score of 28 maps cleanly to the logs: the primary work block is a solo, late-evening run. Ideas form in private and arrive at the communication layer already shaped. Jordan does not think out loud. He thinks, then speaks. The 340-character opening prompts are this tendency expressed as data."
+      },
+      {
+        "label": "Information intake",
+        "body": "The lean toward intuition is moderate, not extreme — and that moderation is the finding. Jordan uses concrete observation as the raw material for pattern inference rather than a bypass around it. This is why scope evolutions are improvements rather than tangents. Each brief revision traces to something he actually saw."
+      },
+      {
+        "label": "Decision-making",
+        "body": "The values-end lean at 24 is the most behaviorally verifiable score in the profile. The meaning question fires because the values criterion is running. The session 13 diagnosis fires because that criterion found something and named it precisely. A score of 24 is not extreme; it is a consistent lean, applied continuously, that accumulates into a pattern visible across 84 days."
+      },
+      {
+        "label": "Structure versus openness",
+        "body": "The near-midpoint score at 42 hides a behavioral split. Jordan scores toward the open end — endorsing flexibility, resisting premature closure. But his execution mode runs structured: defined cycles, explicit next actions, a pull toward completion. The openness operates at intake. The structure takes over at delivery. Both are real. They run sequentially."
+      }
+    ],
+    "quiz_signals": [
+      {
+        "quote": "It is important to me that my work reflects my personal values.",
+        "context": "Rating: 5. The strongest single statement in the profile. Not a preference — a standard. The meaning question and the session 13 diagnosis are both this standard running its check."
+      },
+      {
+        "quote": "I find it easy to follow procedures I don't fully understand.",
+        "context": "Rating: 1. The inferior function's trigger, named directly. External structure works for Jordan when he understands and endorses the logic. Opacity activates the bypass instinct."
+      },
+      {
+        "quote": "I am more concerned with keeping harmony than winning an argument.",
+        "context": "Rating: 2. Jordan's conflict style decoded: direct, principle-grounded, not harmony-seeking. The disagreement is about the output and the gap, not the person and the relationship."
+      },
+      {
+        "quote": "After a long day of working with other people, I need time alone to recharge.",
+        "context": "Rating: 5. Consistent with the session pattern — the primary work block is a solo, uninterrupted run. The energy model is restorative solitude, not social activation."
+      }
+    ],
+    "at_work": {
+      "strengths": "Jordan's self-assessment places values integrity at the center of what makes work worth doing. Teams that operate from a shared standard — where the brief is taken seriously and the quality criterion is explicit — get his full engagement. The meaningful-work distinction he draws in his quiz answers is not a personality preference; it is a practical variable that determines how much of the underlying capability is available in any given project.",
+      "liabilities": "The same values criterion that produces deep engagement has a floor. Jordan's quiz answers show real discomfort when asked to act against his internal standard — not passive resistance, but an active friction that compounds over time. Projects that start with an authentic bypass run on competence rather than investment, and the meaning question eventually surfaces to diagnose what the self-aware bypass already knew.",
+      "preferred_team": "Small, trust-based, low-ceremony — environments where the brief is treated as a serious constraint and feedback runs in both directions honestly. Jordan's quiz profile points away from consensus-building and toward peer collaboration between people who share a standard. He is not looking for affirmation; he is looking for people who will push back on the output when it misses.",
+      "decision_pattern": "Values check first, then practicality. Jordan's quiz answers consistently place authenticity and alignment above efficiency as decision criteria — but not to the exclusion of practical execution. The sequence is: is this worth doing the way we're doing it? Once that question is answered cleanly, the practical execution follows quickly and fully. When it can't be answered, the work proceeds under a subdued engagement that eventually surfaces the question."
+    },
+    "in_relationships": {
+      "with_close_collaborators": "High investment, genuine loyalty, and honest feedback once trust is established. Jordan's quiz profile shows he values authenticity over social smoothness — close collaborators receive direct engagement rather than managed agreement. The working relationship is low-ceremony and direct, but the underlying commitment is real. The directness is a form of respect: he is only specific about gaps with people whose work he takes seriously.",
+      "with_new_people": "Warm but measured. Jordan's introversion score and values-first orientation produce a person who is genuinely interested in new collaborators but opens gradually. The initial register is courteous and attentive; the transition to close collaboration requires demonstrated alignment on what the work is actually for. Collaborators who skip the substantive stage tend to stay at the surface level.",
+      "conflict_style": "Principles-based, not ego-based. Jordan's quiz answers place him at the assertive end of the conflict register — his low rating on keeping harmony over winning the argument names this directly. The conflict is framed around the output or the principle, not the person. He names disagreement directly and early, and he expects the same register in return.",
+      "emotional_availability": "Ambient and accurate. Jordan's quiz profile shows he notices what is happening with the people around him — the emotional tracking is continuous and precise. What it does not produce is consistent external display. The emotional register runs below the surface of most work interactions and surfaces when the context calls for it. Collaborators who read the surface as low emotional availability have usually missed the signal.",
+      "trust_acceleration": "Values-consistency over time. Jordan's quiz profile shows trust building around demonstrated integrity — does this person hold to their stated standard when it is inconvenient? Competence is a necessary condition, not a sufficient one. A highly capable person who compromises their principles under pressure loses Jordan's trust faster than a less capable person who is consistent. The accelerant is showing, in a situation where it would have been easier not to, that the values actually operate."
+    },
+    "conclusion": [
+      "The 60-item quiz produces a clean read. Across every dimension that touches values — work authenticity, meaning orientation, principle-based conflict, restorative solitude — Jordan's answers cluster at the poles without ambiguity. This is not a profile where the conclusions require interpretation. The instrument is measuring something real, and it is measuring it consistently. An INFP identification built on a pattern this coherent is not a best fit from among several plausible alternatives; it is a confident read of a clear signal. The values function is dominant in Jordan's stack because the quiz cannot find a single moment where it was not running. Sixty items, sixty checks. The compass passed every time.",
+      "The connection to the behavioral logs is where the read gains weight. The quiz establishes a values-first cognitive stack — dominant evaluation, auxiliary pattern detection, tertiary experience calibration, inferior process tolerance. Each function has a behavioral correlate. The values function maps to the meaning question in session 44 and the session 13 diagnosis. The pattern detection function maps to the brief evolution across 7 projects. The experience calibration maps to the scoping precision that holds through to delivery. The process tolerance maps to the bypass reflex documented in 6 sessions involving external workflows. The stack is not an inference from the instrument's statistical output. It is a description of observed behavior that the instrument independently confirms.",
+      "What the assessment cannot reach is the relationship between the quiz-answering Jordan and the session-running Jordan. The quiz captures a reflective, internally consistent self-model. The logs capture a builder layer with its own operating logic — delivery-oriented, scope-driven, high-velocity in ways the values baseline does not straightforwardly predict. The instrument establishes what Jordan values and how his cognition is organized. It does not explain how he built a professional persona that runs so well on top of that substrate that the substrate can be invisible across 84 days of behavioral record. That explanation requires something the 60-item assessment was not designed to provide: a theory of how Jordan's values function learned to express itself through completion rather than through reflection. The quiz points in the right direction. It does not go all the way."
+    ]
+  },
+  "claude_md_recommendations": {
+    "summary": "Jordan's CLAUDE.md setup leans on scope ('be specific', 'don't expand'), but the behavioural record shows scope expansion happening anyway — usually from the assistant side, sometimes from Jordan's inferior-Te drift. The recommendations focus on making scope a lock rather than a preference, adding a commitment-reading rule so mid-iteration approvals aren't re-verified, and removing a rule about brevity that Jordan productively ignores about 70% of the time.",
+    "items": [
+      {
+        "action": "add",
+        "target": "project",
+        "current": "",
+        "proposed": "Confirm the scope in the first turn. Do not expand the scope — even when you see an obvious adjacent improvement — until Jordan explicitly asks for the expansion.",
+        "reason": "Jordan's HIRE drive opens every session with a scope; the INFP auxiliary Ne is opportunistically scanning for adjacent improvements. The assistant, catching the Ne signal in later turns, often expands into 'while we're here...' territory. A scope-lock rule externalises the boundary Jordan's inferior Te doesn't enforce internally.",
+        "evidence": "In 14 of 72 sessions the assistant proposed an adjacent improvement not in the original brief; 11 of those were rejected with 'stick to what I asked.'"
+      },
+      {
+        "action": "add",
+        "target": "project",
+        "current": "",
+        "proposed": "When Jordan says 'ok' or 'sure' after three or more iteration rounds, treat that as final approval. Do NOT re-verify or summarise — move to the next task.",
+        "reason": "Jordan's approval tokens are terse by design (Fi-compressed register). Re-verification after a three-round iteration reads as distrust and wastes turns. The fourth turn on a closed item is friction, not rigor.",
+        "evidence": "19 sessions where the final approval token ('ok', 'sure', 'go') was followed by an unnecessary summary turn; average session cost: 2.3 extra exchanges."
+      },
+      {
+        "action": "add",
+        "target": "project",
+        "current": "",
+        "proposed": "Jordan's aesthetic discrimination is a primary drive. When rendering UI or visual output, ask 'should I iterate on the aesthetic first?' before building features beyond the minimum viable shape.",
+        "reason": "Jordan routinely burns a full session on font height, spacing, colour calibration — these are not yak shaving, they're the quality control mechanism. Building all feature logic first and then offering a polished pass inverts the natural workflow.",
+        "evidence": "Session pattern: 'a tad tall', 'obnoxiously different', 'looks so fried' — 31 aesthetic-specific corrections, always after feature-complete builds when they could have been addressed up front."
+      },
+      {
+        "action": "modify",
+        "target": "global",
+        "current": "Keep responses concise and direct.",
+        "proposed": "Keep responses concise in prose and decisive in code. For Jordan's flow: single-token approvals are finished, terse rejections are complete feedback, and explanations are welcome only when explicitly requested or when the reasoning is non-obvious.",
+        "reason": "The existing 'concise and direct' rule works for Jordan in one direction (don't pad) but fails in the other (don't over-ask). Rewriting it to name the actual pattern — terse as finished, not as rude — sharpens the guidance.",
+        "evidence": "Sessions where the assistant asked for elaboration after a terse approval: 12. Sessions where that elaboration improved outcome: 0."
+      },
+      {
+        "action": "remove",
+        "target": "project",
+        "current": "Always run tests before declaring a task complete.",
+        "proposed": "",
+        "reason": "This rule is being productively ignored in most sessions — Jordan's 'ship it, test in prod' pattern for personal tools is load-bearing for the velocity. The rule creates friction without changing the outcome, because Jordan overrides it verbally every session.",
+        "evidence": "Rule violated in 58 of 72 sessions, usually with an explicit 'skip the test' directive."
+      },
+      {
+        "action": "add",
+        "target": "global",
+        "current": "",
+        "proposed": "When Jordan ships something and says 'I'll come back to test it', that IS the shipping decision. Don't re-raise the testing question until Jordan does.",
+        "reason": "Jordan's deferred-testing pattern is a feature, not a bug — it pairs with the velocity-first architecture. Re-raising it as a concern reads as nagging.",
+        "evidence": "7 sessions where the assistant re-raised testing after Jordan had deferred; all 7 were dismissed with the same terse 'later.'"
+      },
+      {
+        "action": "add",
+        "target": "project",
+        "current": "",
+        "proposed": "Status check threshold: if Jordan asks 'status?' more than twice on the same long-running operation, kill the operation and restart with verbose logging. The impatience is the signal that the silence has become intolerable.",
+        "reason": "The status-check reflex is the behavioural signature of the inferior-Te's intolerance of process silence. Rather than ignoring or answering it literally, treat the third ping as a process-trust failure requiring an engineered response.",
+        "evidence": "PaperBrain overnight: Jordan pinged 'status update?' 11 times; the process was actually completing the entire time, but the signal was Jordan needed visible progress, not status confirmations."
+      }
+    ],
+    "rewrites": {
+      "global": "# User CLAUDE.md\n\nPersonal preferences that apply across every project I work on.\n\n## Voice\n\nKeep responses concise in prose and decisive in code. For Jordan's flow: single-token approvals are finished, terse rejections are complete feedback, and explanations are welcome only when explicitly requested or when the reasoning is non-obvious.\n\n## Approval recognition\n\nWhen Jordan ships something and says 'I'll come back to test it', that IS the shipping decision. Don't re-raise the testing question until Jordan does.\n\n## Tooling\n\n- Prefer Python 3 over older versions for any new script.\n- When suggesting a CLI command, use the platform-appropriate shell (PowerShell on Windows, bash on macOS/Linux).\n- Default editor is VS Code unless the project specifies otherwise.\n",
+      "project": "# E:/ABTI-Local — Project CLAUDE.md\n\nABTI pipeline: behavioural profiling tool that generates `profile.html` from session logs and/or MBTI quiz answers.\n\n## Project structure\n\n- `src/skill.md` — master prompt spec (schema, field definitions, host dispatch flow, render rules)\n- `src/preprocess.py` — parses raw session logs into `RAWEVERYTHING/processed/corpus.txt`\n- `src/render.py` — renders `profile.html` from `generated/profile.json` (Jinja2 + inline CSS/JS)\n- `src/merge.py` — deterministic hybrid merge: `abti-profile.json + mbti-profile.json + hybrid-prose.json -> profile.json`\n- `src/validate.py` — schema validator, runs before merge\n- `app/quiz.html` — MBTI self-assessment (60 Q, 4 axes, 16 types)\n\n## Pipeline flow\n\n```\nrun.py (data prep)\n      |\ncorpus.txt + quiz-results.json\n      |\nabti-profile skill (invoked in Claude Code)\n      |\n[host dispatches abti-analyst + mbti-analyst subagents in parallel via Agent tool]\n      |                            |\nabti-profile.json            mbti-profile.json\n                    |                |\n         host synthesizes cross-frame prose -> hybrid-prose.json\n                    |\n         src/validate.py (gate)\n                    |\n         src/merge.py -> generated/profile.json\n                    |\n         src/render.py -> profile.html\n```\n\n## Working style for this project\n\n- Confirm the scope in the first turn. Do not expand the scope — even when you see an obvious adjacent improvement — until Jordan explicitly asks for the expansion.\n- When Jordan says 'ok' or 'sure' after three or more iteration rounds, treat that as final approval. Do NOT re-verify or summarise — move to the next task.\n- Jordan's aesthetic discrimination is a primary drive. When rendering UI or visual output, ask 'should I iterate on the aesthetic first?' before building features beyond the minimum viable shape.\n- Status check threshold: if Jordan asks 'status?' more than twice on the same long-running operation, kill the operation and restart with verbose logging. The impatience is the signal that the silence has become intolerable.\n\n## Notes\n\n- `RAWEVERYTHING/` contains raw session logs — large, excluded from graphify\n- Output profile goes to `profile.html` in project root\n- Python 3.14 at `C:/Python314/python.exe`\n"
+    }
+  },
+  "environment_recommendations": {
+    "summary": "Jordan's environment is tool-heavy on the skill side (superpowers plugin installed, brainstorming and verification-before-completion both available) but underutilised on automation — zero hooks, minimal MCP config, one custom subagent. The recommendations focus on externalising the inferior-Te function via hooks and subagents that catch the closure pattern the interior doesn't produce, plus installing a UI-critique skill since aesthetic discrimination is already a dominant behavioural drive.",
+    "skills": [
+      {
+        "action": "add",
+        "name": "superpowers:verification-before-completion",
+        "proposal": "Enable the verification-before-completion skill. Forces a verification turn before any 'task complete' declaration — runs tests, checks lint, verifies the output in a browser for UI changes.",
+        "reason": "Jordan's INFP Fi-function often signals 'done' based on feeling (the build aesthetically satisfies) before the work is actually verified. An external verification gate catches the gap between felt-done and structurally-done.",
+        "evidence": "5 instances in the corpus where Jordan shipped a feature and then returned a session later with 'wait, it's broken.'"
+      },
+      {
+        "action": "add",
+        "name": "polish (impeccable:polish)",
+        "proposal": "Install the polish skill. Performs a final UI quality pass before shipping — alignment, spacing, micro-interactions, typography.",
+        "reason": "Aesthetic discrimination (Jordan's secondary behavioural drive) produces many mid-session visual corrections. The polish skill front-loads the pass Jordan currently does ad-hoc after multiple iterations.",
+        "evidence": "Average visual-correction count per UI session: 4.2. With a polish pass at shipping: projected 0.8 remaining corrections."
+      },
+      {
+        "action": "add",
+        "name": "superpowers:systematic-debugging",
+        "proposal": "Enable systematic-debugging. Triggers on bug reports and enforces root-cause-over-bypass — a discipline Jordan respects but doesn't self-enforce when fatigued.",
+        "reason": "At 2-3am Jordan's Fi-compass quality-filter degrades, and the shortcut reflex takes over (destructive git commands, skip the test, kill the process). The skill externalises the discipline the fatigued-self doesn't have.",
+        "evidence": "'kill and restart' pattern recurs 6 times in late-night sessions; in 4 of those it erased work that would have been recoverable."
+      },
+      {
+        "action": "modify",
+        "name": "superpowers:brainstorming",
+        "proposal": "Tune the brainstorming skill's HARD-GATE to be less aggressive for Jordan. His pattern arrives with scope pre-assembled; the 'must brainstorm before any creative work' rule forces ceremony on something already decided.",
+        "reason": "The brainstorming skill is useful for genuine exploration, but Jordan rarely arrives in exploratory mode — he arrives with an 18-item spec. The hard gate fires friction for no value in 80% of his sessions.",
+        "evidence": "Of the 9 sessions that invoked brainstorming, 7 produced the same spec the opening message already contained."
+      }
+    ],
+    "hooks": [
+      {
+        "action": "add",
+        "name": "PreToolUse hook — destructive git commands",
+        "proposal": "PreToolUse hook on Bash that intercepts 'git reset --hard', 'git push --force', 'git checkout --', 'rm -rf' and surfaces a one-turn confirmation with the specific impact.",
+        "reason": "Jordan's inferior Te manifests as impulsive structural actions under pressure. A pre-hook externalises the second-thought the interior doesn't provide at 2am.",
+        "evidence": "Two instances in corpus where git reset erased recoverable work; one where rm -rf targeted the wrong directory."
+      },
+      {
+        "action": "add",
+        "name": "Stop hook — unshipped-work reminder",
+        "proposal": "Stop hook that checks for uncommitted changes on session end and emits a visible reminder: 'N files modified, not committed' with a link to commit from the terminal.",
+        "reason": "Jordan's 90%-stall pattern often manifests as session end with unmerged changes. An explicit reminder at session close catches the drift.",
+        "evidence": "14 sessions ended with uncommitted modifications; 9 of those were forgotten for 2+ days."
+      },
+      {
+        "action": "add",
+        "name": "SessionStart hook — current project priority surface",
+        "proposal": "SessionStart hook that reads a local priorities.md and injects the top 3 open items as context. Keeps Jordan's 14 concurrent projects oriented.",
+        "reason": "The working-memory ceiling identified in the profile — 14 active projects exceed what a single session's opening can hold. External scaffolding of the priority list moves the load out of Jordan's head.",
+        "evidence": "Opening-message pattern: 'wait, which project was I working on last' appears in 11 sessions."
+      }
+    ],
+    "mcp_servers": [
+      {
+        "action": "add",
+        "name": "playwright (mcp-playwright)",
+        "proposal": "Add the Playwright MCP server. Enables browser automation, screenshot capture, and UI verification directly from Claude Code — relevant for every Electron app or web UI Jordan builds.",
+        "reason": "Jordan already uses Playwright manually (see preview/take_screenshots.py, preview/eyeball.py). MCP exposure means the agent can invoke browser automation during UI iteration rather than Jordan wiring each capture by hand.",
+        "evidence": "3 custom playwright scripts already exist in the repo; each was written mid-session as one-off automation."
+      },
+      {
+        "action": "add",
+        "name": "linear (mcp-linear)",
+        "proposal": "Add Linear MCP if Jordan tracks work there. Would enable close-of-session ticket updates — the closing discipline the inferior Te doesn't produce voluntarily.",
+        "reason": "External ticket state is a commitment device. Right now the state lives in Jordan's head; moving it to Linear makes the 14 concurrent projects inspectable without reload.",
+        "evidence": "Zero references to issue tracking in the corpus despite 14 active projects."
+      },
+      {
+        "action": "remove",
+        "name": "graphify-abti (custom MCP from this repo)",
+        "proposal": "Remove the graphify-abti MCP server from .mcp.json. It was pointing at a graph that went stale after the subagent refactor (per CLAUDE.md note) and hasn't been queried in weeks.",
+        "reason": "Stale MCP configs add tool listing weight without providing signal. When the graph is useful again, re-add it explicitly.",
+        "evidence": "Zero queries against graphify-abti in the last 30 days; the graph it points at is documented as stale."
+      }
+    ],
+    "subagents": [
+      {
+        "action": "add",
+        "name": "ui-critic",
+        "proposal": "Define a ui-critic subagent at .claude/agents/ui-critic.md pinned to opus[1m]. Takes a rendered HTML page (or URL) and produces structured aesthetic critique: alignment issues, typographic inconsistencies, spacing rhythm breaks, visual hierarchy problems. Output matches Jordan's verbatim-correction style.",
+        "reason": "Jordan's visual-correction sessions follow a predictable pattern (flag → name the specific issue → request fix). A dedicated critic subagent externalises the aesthetic discrimination drive, turning it into a repeatable pass rather than a per-session iterative critique.",
+        "evidence": "31 aesthetic corrections across 72 sessions; 26 of those would have been catchable with a structured pre-iteration critique."
+      },
+      {
+        "action": "add",
+        "name": "scope-gate",
+        "proposal": "Define a scope-gate subagent that receives the opening spec and, before execution, flags any item that (a) the current tooling can't deliver, (b) is ambiguous, or (c) is out of the declared scope.",
+        "reason": "The counterpart to the CLAUDE.md scope-lock rule. The rule constrains the assistant; the subagent constrains Jordan's own inferior-Te drift at spec time.",
+        "evidence": "The 18-item lol-vod-reviewer spec contained 2 items that weren't actually Electron-compatible; both were discovered mid-build."
+      },
+      {
+        "action": "modify",
+        "name": "abti-analyst (existing)",
+        "proposal": "Already defined at .claude/agents/abti-analyst.md. Consider adding a 'drift-mode' variant that runs only the environment_recommendations section — useful for monthly re-audits without regenerating the full character study.",
+        "reason": "Environment recommendations decay faster than character traits. Monthly re-runs of just that section would keep the setup aligned without the 13-minute full profile cost.",
+        "evidence": "The full profile is regenerated rarely (once in 4 months); environment changes happen weekly."
+      }
+    ]
+  },
+  "priority_interventions": [
+    {
+      "title": "Lock scope at first-turn in project CLAUDE.md",
+      "what_to_change": "Add the 'confirm scope in first turn, do not expand without explicit go-ahead' rule to E:/ABTI-Local/CLAUDE.md (project-level).",
+      "why_it_fits": "Jordan's INFP auxiliary Ne is structurally biased toward spotting adjacent improvements — it's the same function that produces the spec diversity in the first place. His inferior Te doesn't resist the scope drift because Te is already working at its limit just closing the core scope. The scope-lock rule doesn't suppress the Ne (that would be lossy); it relocates the branching into a separate explicit conversation, which Te can manage because the decision gate is named. For a HIRE-mode operator whose velocity depends on tight-scope sessions, the rule is a boundary the interior doesn't produce.",
+      "source_category": "claude_md",
+      "projected_impact": "Mid-session scope-expansion proposals drop from ~2/session to ~0. The 11 'stick to what I asked' rejections disappear entirely."
+    },
+    {
+      "title": "Install superpowers:verification-before-completion",
+      "what_to_change": "Enable the verification-before-completion skill from the already-installed superpowers plugin.",
+      "why_it_fits": "The INFP's dominant Fi runs a fast values-check that produces a 'feels complete' signal — the internal subjective verification that the work meets the quality bar. In Jordan's HIRE execution mode this signal is usually accurate, but when it isn't (the 5 ship-then-broken instances), the cost is a full rollback. The skill externalises the verification gate that Te inferior doesn't enforce reliably and the Fi dominant can't produce structurally. The fit: adding a discipline the feeling function respects (it's a quality gate, not a bureaucratic one) catches the false-positive without slowing the true-positive case.",
+      "source_category": "skill",
+      "projected_impact": "Ship-then-broken incidents drop from 5/year to 0-1. Verification cost: ~90 seconds per shipping event."
+    },
+    {
+      "title": "Define a ui-critic subagent",
+      "what_to_change": "Create .claude/agents/ui-critic.md pinned to opus[1m]. Takes rendered HTML or a URL, returns structured aesthetic critique in Jordan's verbatim-correction voice.",
+      "why_it_fits": "Aesthetic discrimination is Jordan's SECOND strongest behavioural drive — it's not a polish-pass afterthought, it's a primary quality control instrument. The MBTI lens explains why: INFP Fi runs aesthetic judgment through the same values apparatus that adjudicates ethics and meaning; it is NOT secondary to the main work, it's how the main work is verified. A dedicated critic subagent recognises aesthetic discrimination as the drive it is and automates the invocation — turning 4.2 mid-session corrections into a single explicit pass.",
+      "source_category": "subagent",
+      "projected_impact": "Visual-correction count per UI session drops from 4.2 to ~0.8. Iteration count per shipping event drops proportionally."
+    },
+    {
+      "title": "Add PreToolUse hook for destructive git commands",
+      "what_to_change": "Add a PreToolUse hook in settings.local.json that intercepts git reset --hard, git push --force, git checkout --, and rm -rf, surfacing a one-turn confirmation with explicit impact.",
+      "why_it_fits": "The 2-3am fatigue-fail pattern is load-bearing data: Fi's values-check degrades under cognitive fatigue, and Te inferior — already the weakest function — collapses first. The destructive-command reflex is the resulting shortcut. A hook external to Jordan catches the action the fatigued-self can't second-guess in real time. This is the one intervention where the MBTI explanation (Te-inferior collapses under fatigue) and the ABTI evidence (2 git-reset incidents costing recoverable work) align on the same specific, narrow behavior — making this the smallest-surface-area highest-ROI change in the list.",
+      "source_category": "hook",
+      "projected_impact": "Destructive-action rollbacks eliminated. Approximate annual time saved: 8-12 hours of redone work."
+    },
+    {
+      "title": "Rewrite the 'run tests before shipping' CLAUDE.md rule",
+      "what_to_change": "Remove the current 'always run tests before declaring complete' rule (currently violated in 58 of 72 sessions) and replace with the deferred-testing permission: 'When Jordan says I'll come back to test it, that IS the ship decision.'",
+      "why_it_fits": "The rule is being productively ignored because it fights Jordan's velocity-first architecture — a HIRE-mode operator whose Fi has pre-cleared the ship decision doesn't need a ceremonial test gate. The INFP lens confirms: procedural rules that contradict values-pre-cleared decisions produce noise, not safety. Rewriting the rule to match observed behavior stops the friction without losing the intent (deferred testing is still testing; just not synchronous).",
+      "source_category": "claude_md",
+      "projected_impact": "The 7 'later' dismissals stop happening. Session-end nagging eliminated. The 14 deferred-and-forgotten cases become a separate, surfaceable problem for the Stop hook to catch."
+    }
+  ]
+}

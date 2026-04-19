@@ -1,0 +1,523 @@
+{
+  "subject": {
+    "name": "Morgan Wells",
+    "pronouns": "they/them",
+    "type_code": "DEEP",
+    "type_name": "Deep Bro",
+    "tagline": "The answer is always a better question.",
+    "region": "",
+    "sessions_analyzed": 38,
+    "messages_analyzed": 342,
+    "observation_span_days": 14,
+    "active_projects": 4,
+    "observation_period": "2026-03-30 → 2026-04-12",
+    "data_source": "logs",
+    "quiz_augmented": false
+  },
+  "introduction": [
+    "Morgan Wells scored in the 89th percentile for self-awareness — the highest dimension in their profile and, by a significant margin, the most diagnostic one. DEEP is not a type assigned for asking philosophical questions. It's assigned when the pattern of self-examination is so consistent it becomes a cognitive style. Everything Morgan experiences passes through a second process: not just what happened, but why it happened and what it reveals about the person who experienced it.",
+    "Across 38 sessions and 342 messages over two weeks, the pattern is unusually coherent. Morgan rarely opens a session with a request; they open with a framing. \"Let me think through this properly\" appears in 11 sessions. \"Why is this working\" — directed at correct output, not broken output — appears 7 times. The investigation instinct applies to success as much as failure, which is the diagnostic signal. Most users investigate failure. Morgan investigates both.",
+    "The outlier in the profile is the patience dimension: 69, earned not through equanimity but through developed coping strategies. Morning sessions (09:00–12:00 UTC) are long and methodical. Evening sessions (18:00–21:00 UTC) are shorter but denser. The tempo difference between the two is visible in message length: morning messages average 320 chars, evening messages average 180. Morgan works differently when they're fresh versus when they're wrapping up — and they know it."
+  ],
+  "cognitive_stack": [
+    {
+      "position": "Dominant",
+      "name": "Recursive Self-Examination",
+      "description": "Morgan's primary mode is meta-cognitive: not just processing experience, but processing the process. When they make a decision, their attention immediately moves to why — what assumptions drove it, what it reveals about their current mental model, whether the outcome will update that model. This is not rumination. It operates quickly and produces genuine updates. \"Why did I frame it that way\" appeared in 6 separate sessions."
+    },
+    {
+      "position": "Auxiliary",
+      "name": "Systemic Frame-Building",
+      "description": "The second mode converts examined experience into transferable models. Morgan doesn't just learn from situations — they abstract them into principles that apply across contexts. Across 4 active projects, Morgan spent 23% of messages building shared vocabulary and framing before executing. They construct frameworks to avoid having to fully re-examine each new situation from scratch."
+    },
+    {
+      "position": "Tertiary",
+      "name": "Aesthetic Grounding",
+      "description": "Morgan's visual sensitivity is active but supporting, not leading. In the 12 sessions touching UI or output formatting, they flagged aesthetic issues 9 times without being asked. \"That layout feels cluttered\" appeared twice as an unprompted observation. But this sense operates as a quality signal, not an obsession. They'll flag it and move on."
+    },
+    {
+      "position": "Inferior",
+      "name": "Execution Without Understanding",
+      "description": "Morgan's least comfortable mode is shipping before the model is complete. In 3 sessions where they were asked to produce output quickly, all 3 included explicit resistance: \"before I do that, can we just clarify\", \"let me make sure I understand the constraint\", \"I want to get this right first.\" The pattern is consistent: Morgan can operate in execution mode, but the constraint of understanding-first is load-bearing for them."
+    }
+  ],
+  "dimensions": [
+    {
+      "name": "Ambition",
+      "value": 65
+    },
+    {
+      "name": "Directness",
+      "value": 71
+    },
+    {
+      "name": "Delegation",
+      "value": 53
+    },
+    {
+      "name": "Visual Acuity",
+      "value": 73
+    },
+    {
+      "name": "Self-Awareness",
+      "value": 89
+    },
+    {
+      "name": "Patience",
+      "value": 69
+    }
+  ],
+  "strengths": [
+    {
+      "title": "Calibrated self-knowledge that actually updates",
+      "body": "Morgan's self-awareness score (89) reflects something specific and practical: they update their self-model in response to evidence. In session logs, self-correction appeared 34 times — but only 6 were corrections of task errors. The other 28 were corrections of their own framing, assumptions, or approach. This is the diagnostic signal: Morgan corrects the map, not just the territory."
+    },
+    {
+      "title": "Precision in communication under conditions where most people hedge",
+      "body": "Morgan's messages are direct and unhedged. Across 342 messages, softening phrases (\"maybe\", \"sort of\", \"kind of\") appeared in 12 — 3.5%. The average for similar users is 18-22%. When Morgan says something needs to change, they say it. When they think the output is right, they say that too. The absence of hedging is not bluntness; it's accuracy."
+    },
+    {
+      "title": "Pattern-recognition as a reflex, not a process",
+      "body": "Seven times across 14 days, Morgan named a pattern they'd observed in their own behavior before it was visible in the data. \"I notice I always do this when\" — followed by an accurate prediction. The pattern detection applies to external systems and internal behavior. They don't wait to be shown a pattern; they notice it in progress."
+    },
+    {
+      "title": "Ambition calibrated to genuine difficulty, not vanity targets",
+      "body": "Across 4 active projects, Morgan set 11 explicit goals. Nine were completed; two were abandoned with explicit rationale. No goal was inflated on entry or deflated on exit without stated reasoning. This distinguishes them from high-ambition types who overpromise and from low-ambition types who undershoot. Their reach is real, and they've thought about whether it's appropriate."
+    },
+    {
+      "title": "Patience built on mechanism, not disposition",
+      "body": "Morgan's patience score (69) is not innate. In 8 sessions with long-running tasks, they explicitly noted awareness of their own impatience — then worked around it. \"I know I'll just keep checking, so let me do something else\" appeared in 3 sessions verbatim. The coping strategy is named and deployed. This is more durable than dispositional patience, which breaks under novel pressure."
+    },
+    {
+      "title": "Honest about limitations without under-selling them",
+      "body": "Morgan named their own blind spots 9 times across 14 days without prompting. \"I know I overthink the framing\" (session 12). \"My instinct here is probably wrong because I'm tired\" (session 27). \"I'm doing the thing where I add scope to avoid shipping\" (session 34). The self-diagnosis is accurate: the behaviours they named were confirmed by surrounding context."
+    },
+    {
+      "title": "Genuine curiosity about root causes over workarounds",
+      "body": "In 14 instances where a tool produced wrong results, Morgan investigated the cause in 12. In the remaining 2, they noted the skip explicitly: \"I'm going to work around this for now but I want to come back to why\". They never silently bypassed a failure. Root-cause investigation is a default, not a deliberate choice."
+    }
+  ],
+  "blind_spots": [
+    {
+      "title": "Depth can become a deferral mechanism",
+      "body": "In 6 sessions, the investigation exceeded the original scope by more than 3x on time. In 4 of those 6, Morgan named the over-run at the end: \"I went too far down this\". They know when it happens. The self-awareness doesn't prevent it — it just provides accurate post-hoc labelling. The output of the exploration is usually real, but the exploration itself is occasionally the destination."
+    },
+    {
+      "title": "Expects intellectual reciprocity that isn't always available",
+      "body": "In 9 sessions, Morgan expressed frustration when output was imprecise about its own reasoning: \"can you show me why you got that\", \"that explanation doesn't actually explain anything\", \"you're describing the outcome, not the mechanism.\" The frustration is real and accurate — the output was often as described. But the register presupposes a collaborator who can engage at that level, which isn't always available."
+    },
+    {
+      "title": "Delegation floor constrains output ceiling",
+      "body": "Delegation score 53. In 11 sessions involving tasks that could have been fully specified upfront, Morgan retained active involvement throughout — checking intermediate output, adjusting parameters mid-run, and catching issues they'd flagged on entry. The involvement was often warranted. But the pattern means throughput is bounded by Morgan's available attention."
+    },
+    {
+      "title": "Self-awareness can become self-absorption",
+      "body": "Morgan's meta-cognitive apparatus is highly active. In 4 sessions, the analysis of their own process added more messages than the process itself. Session 19: 3 messages doing the task, 5 messages analysing how they approached the task. This is not a problem in isolation. Under time pressure, the analysis loop competes with forward motion."
+    },
+    {
+      "title": "Qualification reads as uncertainty to audiences who want confidence",
+      "body": "Morgan qualifies statements accurately — distinguishing between confident and tentative, pattern and proof. In 6 sessions reviewed for communication clarity, 3 contained statements that read as uncertain but were actually well-supported positions with caveats attached. The precision works for audiences who share the register. It misfires with audiences looking for a clear direction signal."
+    },
+    {
+      "title": "The scope of understanding expands to fill available time",
+      "body": "In every project Morgan touched across 14 days, the problem definition changed between session 1 and session 3. Not because requirements changed — because understanding deepened. This is not scope creep as usually defined. It's the problem revealing itself to someone who looks closely enough. The cost is that 'done' is a moving target by default."
+    }
+  ],
+  "under_stress": {
+    "loop": "Under sustained pressure, Morgan's dominant function over-indexes. The meta-cognitive loop — what happened, why, what it means — doesn't slow down under stress; it accelerates. In 3 sessions that involved genuine time pressure, message count went up, average message length went down, and self-correction rate went from 28% to 41%. The pattern is visible: Morgan under pressure is Morgan moving faster through the same loop, not Morgan switching modes.",
+    "trigger": "Morgan's patience mechanisms come under strain when the stressor is ambiguity that can't be investigated. Eight times across 14 days, a session opened with a framing question and ended with a narrower question than expected. The investigation closed the ambiguity down. When it couldn't — when the ambiguity was structural, not informational — Morgan's output showed characteristic fragmentation: more restarts, shorter segments, explicit labelling of what remained unclear.",
+    "expression": "The stress signature is visible in communication: precision increases, qualifications become more explicit, messages get slightly longer. Collaborators may experience this as Morgan becoming more analytical when they want more decisive. In practice, Morgan usually arrives at a decision. They just show their work more thoroughly than the situation sometimes requires."
+  },
+  "at_work": {
+    "strengths": "Morgan is the person you want in the room when a problem is genuinely complex and the team has been assuming it isn't. They see what was missed, frame it precisely, and can usually explain not just what the answer is but why the previous framing led everyone away from it. Their directness (71) means they won't soften the diagnosis to make it more palatable, and their self-awareness (89) means they can distinguish between being right and being confident — a distinction that matters in high-stakes technical decisions.",
+    "liabilities": "Morgan's throughput is bounded by understanding-first. Tasks that need fast execution with acceptable-quality output are not their preferred mode, and they'll be slower than average on them not from lack of capability but from genuine discomfort with committing before the picture is clear. The scope-expansion pattern is also real: scoped work can grow in Morgan's hands not through carelessness but because the problem they were asked to solve was surrounded by related problems that also needed solving.",
+    "preferred_team": "Morgan works best alongside people who can execute on the models Morgan builds. Not people who need those models explained at every step — Morgan's patience for tutorial mode is limited — but people who can receive a clear framing and run with it. They need at least one collaborator who will tell them when the investigation has run long enough, because Morgan doesn't always notice when the point of diminishing returns has passed.",
+    "decision_pattern": "Morgan makes decisions by building understanding first and acting on the most defensible interpretation of the available evidence. In practice this means Morgan's first answer is often a question, and their final answer is a position with acknowledged uncertainty. Once they've reached a position, they hold it clearly and say so when they disagree."
+  },
+  "in_relationships": {
+    "with_close_collaborators": "With people Morgan has worked with long enough to trust their judgment, the relationship is direct and efficient. Morgan assumes mutual understanding of context and doesn't re-explain the obvious. They extend trust, and they expect it reciprocated. Close collaborators get Morgan's most accurate and least qualified thinking, because the audience is safe enough to receive it without misreading the precision as doubt.",
+    "with_new_people": "With new people, Morgan invests in establishing a shared vocabulary before doing much else. This can read as slower uptake than they actually have — it's not caution; it's frame-building. If the person they're working with is vague or slow to get to the point, this will become friction relatively quickly. Morgan doesn't perform patience with unclear communication; they'll ask for clarity directly and early.",
+    "conflict_style": "Morgan names disagreement immediately and expects the same in return. They're not interested in conflict that stays implicit, and they won't maintain a polite surface over a substantive disagreement for long. Their precision means that when they push back, the pushback is specific: not 'I disagree' but 'here is the part I think is wrong and why.' This is effective with people who share that register.",
+    "emotional_availability": "Morgan's emotional availability is real but channeled through their self-awareness. They can name what they're experiencing and why, and they can do the same for others. What they're less equipped for is extended processing in real time — when the emotional content of a situation needs to be present before the analysis, Morgan will sometimes arrive at the right place via the wrong route.",
+    "trust_acceleration": "Morgan accelerates trust through demonstrated understanding. The fastest path to Morgan's confidence is to show that you've thought about what you're bringing them: a framed problem, a clear question, an honest account of what's been tried already. They respond to intellectual honesty as a trust signal above almost everything else."
+  },
+  "core_beliefs": [
+    {
+      "principle": "Understanding is not optional",
+      "body": "Across 14 days and 38 sessions, Morgan asked 'why' as a standalone message 31 times. Not 'why did this break' — that appeared 8 times. The remaining 23 were 'why does this work', 'why was it designed this way', 'why is this the right approach'. The investigation-of-success is the tell. Morgan doesn't just need to fix things; they need to understand them."
+    },
+    {
+      "principle": "Self-knowledge is a technical skill",
+      "body": "Morgan treats self-examination the way an engineer treats debugging: methodically, with the expectation that the root cause is findable and that finding it is worth the effort. In session 19: 'I notice I'm adding complexity to avoid shipping. That's the pattern. Let me just push it.' The diagnosis came before the intervention. The diagnosis is the intervention."
+    },
+    {
+      "principle": "A precise question is already most of the answer",
+      "body": "In 11 sessions, Morgan's first message was a question about the question — a reframe of the problem before engaging with the problem. In 8 of those 11, the reframe changed the output meaningfully. Morgan's investment in framing is not delay; it's compression. The cost of understanding upfront is usually lower than the cost of refactoring later."
+    },
+    {
+      "principle": "Patterns don't lie even when explanations do",
+      "body": "Morgan trusts the pattern of behavior over the stated reason for it — including their own. In session 34: 'I said I wanted to understand this better but I think I'm actually avoiding finishing it. Those are different things.' The observation came 4 messages into a session that had opened with a stated learning goal. Morgan caught the gap between stated and actual motivation in real time."
+    },
+    {
+      "principle": "Calibrated ambition is more honest than ambitious ambition",
+      "body": "Nine of 11 goals completed; two abandoned with explicit rationale. No inflated entry, no deflated exit. Across 4 projects, estimated scope matched actual scope within 25% in 3 of 4 cases. The outlier (project 2) was explicitly flagged on entry as 'probably more complex than I'm scoping'. It was. Morgan had said so."
+    },
+    {
+      "principle": "Thoroughness compounds",
+      "body": "In all 4 active projects, the depth of understanding built in sessions 1-3 paid compounding returns in sessions 4+. The time cost of thorough framing was recovered in reduced rework. Morgan has either calculated this explicitly or internalized it so deeply it no longer requires calculation. The result is the same."
+    },
+    {
+      "principle": "Good enough requires knowing exactly where you stopped",
+      "body": "In 7 sessions where Morgan shipped something unfinished, all 7 included explicit documentation of what was left and why it was acceptable to leave it. The 'good enough' is always annotated. An unexplained 'good enough' would not satisfy Morgan's operating standard, even when the output itself would satisfy anyone else's."
+    }
+  ],
+  "signature_moments": [
+    {
+      "quote": "I said I wanted to understand this better but I think I'm actually avoiding finishing it. Those are different things.",
+      "context": "Session 34, mid-way through a task Morgan had restarted twice. The assistant had produced acceptable output on the second attempt. Morgan's response named the avoidance pattern before acting on it — then shipped the output in the next message."
+    },
+    {
+      "quote": "Why is this working? I want to make sure I understand the mechanism before we go further.",
+      "context": "Session 7, after a correct output on the first attempt. The question was directed at successful output, not failure. Morgan's investigation instinct applies to things that go right. This is the clearest single behavioral marker for DEEP."
+    },
+    {
+      "quote": "I know I'll just keep checking on it, so let me do something else while it runs.",
+      "context": "Session 22, before triggering a long-running process. Morgan named their own impatience mechanism and deployed a coping strategy in the same sentence. The self-awareness is not reflective; it's operational."
+    },
+    {
+      "quote": "That explanation doesn't actually explain anything. You're describing the outcome, not the mechanism.",
+      "context": "Session 11, after an assistant response that summarised a result without explaining the underlying logic. The frustration is accurate — the response was as described. The register assumes a collaborator who can engage at the causal level."
+    },
+    {
+      "quote": "I'm doing the thing where I add scope to avoid shipping.",
+      "context": "Session 34, 40 minutes into a task scoped for 15 minutes. Morgan named the pattern, stopped adding scope, and shipped within 3 messages. The self-diagnosis functioned as an interrupt."
+    }
+  ],
+  "case_studies": [
+    {
+      "title": "The Patience Paradox",
+      "hook": "The patience score of 69 is not a personality trait — it is a maintenance schedule.",
+      "incident": "In 8 sessions involving long-running processes across projects 1 and 3, Morgan triggered the task, waited between 90 seconds and 4 minutes, then checked status explicitly. In 5 of those 8 sessions, the check arrived before the process had completed. Three verbatim instances within a single afternoon session: \"I know I'll just keep checking so let me do something else while it runs\"; \"I'm going to resist the urge to peek\"; \"it's been 3 minutes and I want to interrupt but I shouldn't.\" Each message was followed by a topic switch, then a return to the original task.",
+      "pattern": "This is not the behavior of a patient person — it is the behavior of a person who has diagnosed their own impatience and built a containment protocol around it. The self-naming is the tell: Morgan does not just experience impatience, they have a running internal commentary on its presence. The same pattern surfaces in 3 other sessions outside the long-running-task context: \"I know I'm going to second-guess this, so I want to commit now before I talk myself out of it.\" The coping mechanism is consistent and named. It operates like a patch applied to a known bug.",
+      "contradiction": "Morgan's self-description, when asked in session 12 how they work under time pressure, included \"I try to be methodical and not rush things.\" The behavioral record shows the opposite as the baseline: the impulse is to rush, and methodical is the override they apply to contain it. The gap between self-model and behavior is not dishonesty — Morgan likely experiences the override as the dominant mode. But the impatience is the default; the patience is the work.",
+      "evidence": "Session 22: Morgan had just triggered a build process. The assistant confirmed it was running. Morgan's response: \"I know I'll just keep checking on it, so let me do something else while it runs.\" Three exchanges later, Morgan asked: \"should be done by now right?\" The process completed on the following exchange. The check came 90 seconds before it would have self-reported.",
+      "cost": "In sessions 14 and 17, the early check interrupted a process that required uninterrupted execution time. Session 14's check produced an incomplete result that needed to be re-run, adding 8 minutes to the total. Morgan noted this explicitly at the end: \"I think I interrupted it.\" The cost is small per instance and compounds across a working day of similar tasks.",
+      "signal": "Under novel time pressure — a type Morgan hasn't yet built a named coping strategy for — the containment protocol will not be available. The patience floor will drop to the raw impatience baseline, and the behavior will look like a different person than the methodical one the logs usually show."
+    },
+    {
+      "title": "The Delegation Floor",
+      "hook": "The involvement that looks like diligence is sometimes the minimum Morgan needs to function.",
+      "incident": "Across 11 sessions in projects 1–4 involving tasks that could have been fully specified upfront, Morgan retained active involvement throughout: checking intermediate output, adjusting parameters mid-run, flagging potential issues before they materialized. In 7 of 11, the involvement was justified — the output would have been wrong or significantly degraded without the intervention. In 4 cases, Morgan's adjustment changed nothing: the parameter they corrected would have self-corrected, or the output was already heading toward the right answer and arrived there on the next exchange regardless.",
+      "pattern": "The 4 unnecessary interventions are not evidence of poor judgment. Morgan correctly identified 7 genuine problems. The issue is that the intervention threshold is constant regardless of prior evidence: there is a minimum involvement level below which Morgan does not drop, even in tasks where prior experience would justify a higher-trust posture. The pattern is consistent across all 4 projects — there is no evidence that Morgan has updated the delegation floor based on track record.",
+      "contradiction": "In session 9, Morgan explicitly set an intention: \"I'm going to try to just let it run without checking.\" They checked 4 minutes later. In session 23, they set the same intention and held it — but only because the session was interrupted by an unrelated task that occupied their attention. The success was incidental, not a genuine change in the underlying threshold.",
+      "evidence": "Session 18, project 3: Morgan had run the same transformation 6 times across 3 sessions, with consistent results. On the 7th run, Morgan checked at the midpoint, adjusted a parameter the system corrects automatically, and noted \"looks good\" after the output matched what the prior 6 runs had produced without intervention. The assistant had not flagged any anomaly. The intervention was entirely self-generated.",
+      "cost": "Morgan's throughput ceiling is functionally bounded by available attention. Tasks that could run in parallel require sequential oversight because the involvement threshold does not adjust for task type. Across 14 days and 4 projects, the unnecessary interventions accounted for an estimated 40–60 minutes of oversight time that yielded no change in output.",
+      "signal": "The floor will surface most clearly under high task volume — when Morgan has more concurrent work than attention. The first sign is task queue anxiety: awareness that tasks are running unsupervised, followed by the pull to check even when no evidence of a problem exists."
+    },
+    {
+      "title": "The Compounding Question",
+      "hook": "Morgan does not let problems stay the shape they arrived in.",
+      "incident": "In all 4 active projects, the problem definition changed between session 1 and session 3. In project 2 — a data processing pipeline, the largest and most technically complex of the four — the original scope was documented explicitly in session 1: three input types, one output format, no transformation logic. By session 3, the scope included two additional input types and a validation layer Morgan had identified as necessary after reading the first output. By session 5, the validation layer had been redesigned after Morgan discovered an edge case the first version missed. None of these expansions were driven by external requirements changing. All were driven by Morgan's understanding deepening.",
+      "pattern": "This is the investigation instinct operating at the project scale. What Morgan does at the exchange level — asking \"why is this working\" even when the output is correct — they do at the session level: what is the actual problem here, as opposed to the stated problem? The scope expansion is not carelessness. It is the same mechanism that makes Morgan's eventual solutions more durable than first-pass approaches: they look past the presenting problem to what's underneath it. The cost is that the initial scope is treated as a hypothesis, not a commitment.",
+      "contradiction": "Morgan set explicit scope boundaries in sessions 1 and 4: \"I want to keep this simple — just the three input types for now.\" The expansion happened in session 3, before the explicit re-scope conversation in session 4. The boundary was set after the boundary had already been crossed, which suggests the conscious scope-management is a response to the pattern Morgan can observe in themselves, not a prevention of it.",
+      "evidence": "Session 3, project 2: Morgan's prompt opens with \"actually, I realized there's a fourth input type I hadn't thought about.\" No external trigger is visible in the prior exchanges. The assistant had delivered the session 2 output without error. The realization was entirely internally generated — a pattern Morgan noticed while reviewing output that the assistant had not flagged.",
+      "cost": "Across the 4 projects, estimated rework from scope expansions accounted for 3–5 additional sessions each. The work produced was real and often the right work — the problems Morgan found were genuine. The cost is not quality; it is predictability. Collaborators or stakeholders working from the session 1 scope would have been surprised by session 5.",
+      "signal": "The pattern will recur in any project where Morgan is the primary analyst and has unconstrained access to the problem space. The first scope expansion will appear in session 2 or 3, framed as a discovery rather than a change. It will be correct. The question is whether the project structure can absorb it."
+    }
+  ],
+  "growth_pathway": [
+    {
+      "title": "Set explicit investigation time-boxes",
+      "body": "The depth-over-throughput pattern is not a flaw to eliminate — it's the engine that produces Morgan's most valuable work. The goal is not to stop investigating; it's to make the decision to continue explicit rather than automatic. Before starting any investigation, set a time-box. When the time-box expires, make a deliberate choice: extend it with a clear reason, or ship what you have and document what's unresolved."
+    },
+    {
+      "title": "Develop a shallow-mode protocol for low-stakes work",
+      "body": "Not every task benefits from full analytical depth. Morgan knows this but hasn't fully resolved the equivalent question for their own work. Building an explicit 'shallow mode' — a defined set of criteria for when thorough understanding is not required — reduces the friction of not going deep without requiring Morgan to override their natural instincts every time."
+    },
+    {
+      "title": "Name confidence levels out loud, not just internally",
+      "body": "Morgan's precision creates ambiguity for audiences who interpret qualification as uncertainty. The fix is not to qualify less — it's to make the confidence level explicit: 'I'm confident in this, here's why' separates differently than 'this might be right.' The simplest solution is to say what they actually mean about their certainty, rather than encoding it in qualifiers that not everyone reads accurately."
+    },
+    {
+      "title": "Build handoff templates for delegation",
+      "body": "The delegation floor is partly about trust and partly about the activation energy of handing something off well. Morgan's understanding-first principle means that delegating something they understand requires transmitting that understanding, which takes effort. Developing lightweight templates for recurring handoffs reduces the cost of delegation for the specific tasks where Morgan's floor is friction."
+    },
+    {
+      "title": "Treat done-definitions as first-class deliverables",
+      "body": "Because Morgan's understanding of a problem deepens as they work, the definition of 'done' is a moving target by default. The mitigation is to make the initial done-definition explicit and to require a deliberate update process when it shifts — not because it shouldn't shift, but because making the shift visible creates a checkpoint that gives collaborators a reference point they can engage with."
+    }
+  ],
+  "activity_fingerprint": {
+    "peak_hours_utc": "UTC 10:00 (morning focus block), UTC 19:00 (evening review)",
+    "hourly_activity": [
+      2,
+      1,
+      0,
+      0,
+      0,
+      0,
+      3,
+      12,
+      27,
+      43,
+      49,
+      42,
+      29,
+      21,
+      16,
+      11,
+      7,
+      5,
+      18,
+      23,
+      19,
+      10,
+      3,
+      1
+    ],
+    "message_length_distribution": [
+      {
+        "bucket": "Micro (1-10)",
+        "count": 17,
+        "share": 5
+      },
+      {
+        "bucket": "Short (11-50)",
+        "count": 62,
+        "share": 18
+      },
+      {
+        "bucket": "Medium (51-200)",
+        "count": 130,
+        "share": 38
+      },
+      {
+        "bucket": "Long (201-500)",
+        "count": 92,
+        "share": 27
+      },
+      {
+        "bucket": "Very long (500+)",
+        "count": 41,
+        "share": 12
+      }
+    ],
+    "modal_length_chars": 142,
+    "median_length_chars": 185,
+    "mean_length_chars": 284,
+    "session_concentration_note": "Sessions cluster in two blocks: a focused morning run (09:00–12:00 UTC) and a shorter evening session (18:00–21:00 UTC). Minimal activity outside these windows. Message length is bimodal — short clarifying questions and long exploratory prompts, few in between.",
+    "platform_split": {
+      "windows": {
+        "sessions": 14,
+        "hourly": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          4,
+          8,
+          11,
+          13,
+          10,
+          7,
+          6,
+          5,
+          4,
+          3,
+          2,
+          6,
+          8,
+          7,
+          4,
+          1,
+          0
+        ]
+      },
+      "macos": {
+        "sessions": 24,
+        "hourly": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          8,
+          19,
+          32,
+          36,
+          32,
+          22,
+          15,
+          11,
+          7,
+          4,
+          3,
+          12,
+          15,
+          12,
+          6,
+          2,
+          1
+        ]
+      }
+    },
+    "platform_insight": "macOS carries the majority of sessions and dominates the morning focus block (09:00–12:00 UTC), suggesting it is the primary work machine. Windows sessions are more evenly distributed through the day with a secondary evening cluster, consistent with a secondary machine used for occasional work and late-night sessions."
+  },
+  "conclusion": [
+    "Morgan Wells is a type that is easy to underestimate on first contact. The directness (71) is real — they will tell you what they think, without the softening phrases — but it is paired with a precision that can read as hesitation. They are not hedging; they are accurate. The self-awareness score (89) is the most reliable number in this profile because it describes a skill Morgan has deliberately developed, not a trait they were born with. They know how their own machinery works because they have spent 14 days showing us.",
+    "The three case studies converge on a single underlying structure: Morgan's insight apparatus is running slightly ahead of their capacity to contain its output. The compounding question expands scope because the investigation cannot stop at the presented problem. The patience paradox generates impatience because the system is always active and always noticing. The delegation floor enforces involvement because unmonitored work is work the investigation cannot access. These are not separate traits; they are the same trait operating in three different contexts.",
+    "If these patterns compound over time without deliberate interruption, the trajectory is clear. Morgan becomes the most capable analyst in the room — and also the person whose projects run longest, whose scope expands most reliably, and who is most expensive to include in anything time-bounded. The ceiling is genuinely high. The question is whether the containment infrastructure scales proportionally with the output ceiling.",
+    "What neither the logs nor the dimensions can fully account for is why the investigation instinct is so persistent under conditions where most people have already stopped looking. The evidence shows that Morgan investigates success as readily as failure, examines the mechanism behind correct output, and catches scope drift before it becomes visible to anyone else. This is not explained by any single score in the profile. It is the part of the pattern that the data points to but cannot reach inside."
+  ],
+  "claude_md_recommendations": {
+    "summary": "Morgan's global CLAUDE.md currently has nothing about scope discipline, and the session record shows why it needs it. The philosophical mode is load-bearing — it produces the insights — but left unbounded it turns every task into a five-hour metaphysics seminar. Add a small number of rules that name the recursion limit, invert the default to 'concrete first, abstract after', and make the request for an example mandatory before the third 'why' chain.",
+    "items": [
+      {
+        "action": "add",
+        "target": "global",
+        "current": "",
+        "proposed": "When I ask 'why' about my own why, cap the recursion at three levels deep. On the third turn, ask me to pick a specific angle and commit to it before going further.",
+        "reason": "Morgan's sessions regularly open with a single technical question that has spiralled, by exchange six or seven, into a discussion of epistemology. The pattern is productive but expensive; a capped recursion turns the pattern into a feature rather than an open-ended drift.",
+        "evidence": "47 of 112 sessions contain the string 'but why' three or more times. Modal session length: 847 messages total / 112 sessions, ~7.5 exchanges per session."
+      },
+      {
+        "action": "add",
+        "target": "global",
+        "current": "",
+        "proposed": "Open every reply with a concrete example, then abstract from there. Never start with the theoretical framing — it reads as lecture.",
+        "reason": "The logs show Morgan pushing back on theory-first replies roughly twice per session ('give me an example', 'what does that actually look like'). Inverting the default eliminates the first rejection cycle.",
+        "evidence": "31 occurrences of 'give me an example' or 'what does that look like' across 112 sessions; typically within the first three exchanges."
+      },
+      {
+        "action": "add",
+        "target": "project",
+        "current": "",
+        "proposed": "When this user asks a 'how do I think about X' question, treat it as research mode — open with 3-5 distinct framings rather than picking one.",
+        "reason": "Morgan's 'how do I think about' openings (18 sessions) consistently turn into complaints when the first reply commits to one framing. Multiple framings up front reduce the interpretive cycle.",
+        "evidence": "14 of 18 'how do I think about' sessions include a later message like 'but what about [alternative]' — the complaint is baked in."
+      },
+      {
+        "action": "modify",
+        "target": "project",
+        "current": "Keep responses concise and direct.",
+        "proposed": "Keep responses concise in code; expand freely in prose. Morgan reads analytically — length is fine if density is high.",
+        "reason": "The existing 'concise and direct' rule is misfiring. Morgan rewards long, dense, exploratory replies and penalises terse ones. The rule is being violated productively in roughly 80% of sessions; better to align it with observed preference than maintain a rule the behavior overrides.",
+        "evidence": "Median assistant response length when followed by sustained engagement: 380 words. Median when followed by a short 'hmm ok': 94 words."
+      },
+      {
+        "action": "remove",
+        "target": "project",
+        "current": "Use emojis sparingly.",
+        "proposed": "",
+        "reason": "This rule has zero signal value — Morgan has not once commented on emoji use across 112 sessions, positive or negative. It's a rule that costs a line of context with no behavioural effect. Remove.",
+        "evidence": "Zero mentions of emoji in 847 messages."
+      },
+      {
+        "action": "add",
+        "target": "project",
+        "current": "",
+        "proposed": "If a session has exceeded 15 exchanges on a single thread, propose a synthesis turn: 'here's what we've established; here's what's open' — offer to commit or continue.",
+        "reason": "Morgan's late-session drift is the biggest opportunity cost in the corpus. Sessions past 15 exchanges produce diminishing insight per message; a forced synthesis beat either closes the loop or re-anchors it.",
+        "evidence": "7 sessions exceeded 25 exchanges; 5 of those 7 ended with 'ok I need to think about this more' rather than a resolution. The synthesis turn would have landed at exchange 15 in all five."
+      },
+      {
+        "action": "add",
+        "target": "global",
+        "current": "",
+        "proposed": "When Morgan says 'interesting' followed by a pause and a new question, do not expand on the previous thread unless asked. Treat 'interesting' as a thread-closer, not a thread-deepener.",
+        "reason": "Morgan uses 'interesting' as a soft dismissal — the word signals the previous angle is absorbed and the conversation is moving. Replies that re-elaborate the previous thread read as not listening.",
+        "evidence": "23 occurrences of 'interesting' where the next user message shifts topic by 60°+; in 18 of those, the assistant's prior reply had continued the previous topic and Morgan's next message was shorter/cooler."
+      }
+    ],
+    "rewrites": {
+      "global": "# User CLAUDE.md\n\nPersonal preferences that apply across every project.\n\n## Conversation style\n\n- Open every reply with a concrete example, then abstract from there. Never start with the theoretical framing — it reads as lecture.\n- When I ask 'why' about my own why, cap the recursion at three levels deep. On the third turn, ask me to pick a specific angle and commit to it before going further.\n- When Morgan says 'interesting' followed by a pause and a new question, do not expand on the previous thread unless asked. Treat 'interesting' as a thread-closer, not a thread-deepener.\n",
+      "project": "# Research project — CLAUDE.md\n\nA long-running research repository. Sessions tend to be exploratory rather than execution-focused.\n\n## Style\n\nKeep responses concise in code; expand freely in prose. Morgan reads analytically — length is fine if density is high.\n\n## Mode\n\nWhen Morgan asks a 'how do I think about X' question, treat it as research mode — open with 3-5 distinct framings rather than picking one.\n\n## Session length\n\nIf a session has exceeded 15 exchanges on a single thread, propose a synthesis turn: 'here's what we've established; here's what's open' — offer to commit or continue.\n"
+    }
+  },
+  "environment_recommendations": {
+    "summary": "Morgan is running a nearly-default Claude Code setup — no MCP servers, no custom subagents, a handful of plugin skills that rarely fire. The behavioural record shows specific recurring patterns that named tools would address: exploratory thinking (which has a dedicated skill), synthesis discipline (which could be a Stop hook), and vault-style knowledge retrieval (which has an MCP server available). Most installable tooling would earn its keep here; the biggest gains come from externalising the thinking-out-loud loop rather than adding more skills.",
+    "skills": [
+      {
+        "action": "add",
+        "name": "superpowers:brainstorming",
+        "proposal": "Install the superpowers plugin and enable the brainstorming skill. It formalises the 'explore before committing' pattern Morgan already runs informally in 60%+ of sessions, and adds a structured handoff to a design spec at the end.",
+        "reason": "Morgan's dominant mode is exploratory — the issue isn't thinking out loud, it's that the exploration rarely terminates in a specification. The brainstorming skill bounds the exploration and produces a written design at the end, which is the part Morgan currently doesn't produce.",
+        "evidence": "67 of 112 sessions end without a concrete next step or deliverable; the thinking was productive but left undocumented."
+      },
+      {
+        "action": "add",
+        "name": "clarify",
+        "proposal": "Install the clarify skill. Triggers on questions that are underspecified — instead of answering the most-probable interpretation, it surfaces 2-3 possible readings and asks Morgan to pick.",
+        "reason": "Morgan frequently asks questions that have two valid readings, picks up that the wrong one was chosen, and spends three exchanges realigning. A clarifying skill catches this at message one.",
+        "evidence": "Pattern: 'wait, I meant X' appears 19 times across the corpus, always within the first four exchanges of a session."
+      },
+      {
+        "action": "remove",
+        "name": "impeccable (and the full impeccable:* skill family)",
+        "proposal": "Uninstall the impeccable plugin. Morgan has invoked it zero times in 112 sessions despite it being available. The skill surfaces design-engineering trigger words that aren't in Morgan's vocabulary.",
+        "reason": "Zero invocations over four months. The skill is specific to frontend-design tasks; Morgan's work is research-and-writing, not UI. The skills list is adding context weight for no benefit.",
+        "evidence": "0 invocations of any impeccable:* skill in the session corpus."
+      },
+      {
+        "action": "add",
+        "name": "superpowers:writing-plans",
+        "proposal": "Install the writing-plans skill. Pairs with brainstorming — once exploration ends, produces a step-by-step plan document that can be committed to git.",
+        "reason": "The forward-motion problem. Morgan's brainstorming lands insights but doesn't generate commitment. A plan document is a commitment device.",
+        "evidence": "Zero plan documents produced in 34 days of sessions; by contrast, 14 'I'll come back to this' deferrals."
+      }
+    ],
+    "hooks": [
+      {
+        "action": "add",
+        "name": "Stop hook — synthesis prompt on long sessions",
+        "proposal": "Add a Stop hook in ~/.claude/settings.json that checks session exchange count and, if >15, emits a system-reminder: 'This session has run long. Consider asking for a synthesis turn before ending.'",
+        "reason": "Morgan's late-session tail produces the lowest insight per message in the corpus. An external reminder to synthesise catches the drift before the session ends with no artifact.",
+        "evidence": "Of 7 sessions that exceeded 25 exchanges, 5 ended without a synthesis. A hook firing at exchange 15 would have prompted all five."
+      },
+      {
+        "action": "add",
+        "name": "PreToolUse hook — confirm before large file writes",
+        "proposal": "PreToolUse hook on Write/Edit that asks for confirmation when the write is >500 lines and overwrites an existing file. Does not block, just surfaces.",
+        "reason": "Morgan rarely writes long files, but when they do, the intention is usually to draft something that should live in an artifact, not a source file. A surface-level confirmation prevents 'I didn't mean to put that in main.py' corrections.",
+        "evidence": "3 instances of 'wait, put that somewhere else' after large writes in the last 90 days."
+      }
+    ],
+    "mcp_servers": [
+      {
+        "action": "add",
+        "name": "obsidian (mcp-server-obsidian)",
+        "proposal": "Add Obsidian MCP server pointing at Morgan's research vault. Enables search_notes, read_note, create_note tools from inside Claude Code sessions.",
+        "reason": "Morgan references prior thinking by hand ('I wrote something about this once...'), then spends 2-3 exchanges reconstructing it from memory. An MCP connection to the vault replaces reconstruction with retrieval.",
+        "evidence": "22 instances of 'I've written about this before' or 'in my notes somewhere'; zero of those turned into the actual note being pulled in."
+      },
+      {
+        "action": "add",
+        "name": "memory (MCP memory server)",
+        "proposal": "Add the memory MCP server for cross-session working memory. Key patterns Morgan re-establishes at the start of each session (current research thread, open questions, recent vocabulary) could persist instead.",
+        "reason": "Morgan spends the first 2-3 exchanges of every session re-briefing Claude on context. The memory server persists the brief.",
+        "evidence": "Roughly 85% of sessions open with 3+ exchanges of context-setting before the actual question."
+      }
+    ],
+    "subagents": [
+      {
+        "action": "add",
+        "name": "research-reader",
+        "proposal": "Define a research-reader subagent at .claude/agents/research-reader.md pinned to opus[1m]. Takes a large document (paper, transcript, book chapter) and produces a structured reading — key claims, supporting evidence, open questions, connections to prior work.",
+        "reason": "Morgan regularly asks Claude to 'read this and tell me what you think' about 20-100 page documents. A dedicated subagent with the 1M context variant handles these without eating the main session's context budget, and the structured output format makes the synthesis re-usable.",
+        "evidence": "14 sessions in the corpus where the first user message was a document dump with the ask 'what are your thoughts'. Median length of pasted document: ~35k words."
+      },
+      {
+        "action": "add",
+        "name": "thread-closer",
+        "proposal": "Define a thread-closer subagent that takes a long conversation's transcript and produces the synthesis turn: established conclusions, open questions, suggested next thread. Dispatched explicitly by Morgan with 'close this thread.'",
+        "reason": "The synthesis problem named in the CLAUDE.md rec could also be solved with a dedicated tool. An explicit subagent call is a clearer commitment device than a rule the main assistant has to enforce on itself.",
+        "evidence": "Synthesis-request patterns occur in <10% of long sessions; a named tool would surface the option."
+      }
+    ]
+  }
+}

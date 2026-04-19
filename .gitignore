@@ -1,0 +1,61 @@
+# Generated analysis output — personal, not for the repo
+generated/
+profile.html
+
+# Session data — raw Claude Code session logs and preprocessed corpus (personal)
+RAWEVERYTHING/
+
+# Quiz results — callback output or standalone downloads (personal)
+abti-results-*.json
+quiz-results.json
+
+# Claude Code worktrees — isolated agent workspaces, regenerated on demand.
+# NOTE: `.claude/agents/*.md` IS tracked — those are project subagent definitions
+# for the abti-profile skill (abti-analyst, mbti-analyst). Keep them in the repo.
+.claude/worktrees/
+.claude/settings.local.json
+
+# Local MCP configuration — contains machine-specific absolute paths,
+# and the servers it registers (graphify, etc.) are developer-only helpers
+# unrelated to the profile pipeline.
+.mcp.json
+
+# Per-profile host synthesis — this script holds the hardcoded cross-frame
+# prose for a specific subject's hybrid run (tagline, divergences, composite
+# architecture, conjecture, etc.). It's regenerated per subject; no general
+# template to ship. The pipeline documented in `src/skill.md` §"Host dispatch
+# flow" has the host Claude session write `generated/hybrid-prose.json`
+# directly without needing this script.
+scripts/hybrid_synthesis.py
+
+# Local-only dev helpers — knowledge graphs of the codebase for navigation.
+# Not part of the profile pipeline; no need to ship.
+.graphify_*.json
+graphify-out/
+skillmd-graph/
+
+# Legacy / archival — defunct scripts, old backups, historical design docs,
+# stale rendered artifacts. Kept on disk for reference, excluded from the repo.
+legacy/
+
+# Preview artifacts — rendered HTML and screenshot dumps are reproducible.
+# Source data (profile-*.json) and utility scripts (take_screenshots.py, eyeball.py)
+# stay in the repo.
+preview/examples/*.html
+preview/eyeball/
+preview/screenshots/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Tool artifacts
+.superpowers/
+
+# Ephemeral dev artifacts — audit scratch, Playwright MCP working dir, screenshot
+# dumps, one-off graph reports regenerated from skill.md on demand.
+_audit/
+.playwright-mcp/
+*.png
+GRAPH_REPORT.md
