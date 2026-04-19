@@ -1,4 +1,4 @@
-# ABTIxMBTI-Analyzer
+# Psychograph
 
 *Writes what your Claude Code sessions say about how you actually work — optionally cross-referenced with a ~78-item self-assessment.*
 
@@ -51,8 +51,8 @@ The hybrid path uses self-report as the interpretive frame for corpus behavior (
 **Prerequisites:** Python 3.10+, [Claude Code](https://claude.ai/code) CLI (`claude` on your PATH), sessions at `~/.claude/projects/`.
 
 ```bash
-git clone https://github.com/s1lentblade/ABTIxMBTI-Analyzer.git
-cd ABTIxMBTI-Analyzer
+git clone https://github.com/s1lentblade/psychograph.git
+cd psychograph
 python run.py
 ```
 
@@ -92,7 +92,7 @@ Four stages, each independently runnable.
 ## File structure
 
 ```
-ABTIxMBTI-Analyzer/
+psychograph/
 ├── src/
 │   ├── skill.md                  analysis protocol, JSON schema, writing guidelines
 │   ├── preprocess.py             JSONL → corpus.txt
